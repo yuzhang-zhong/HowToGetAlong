@@ -204,3 +204,14 @@ python -m http.server 8000        # 最后启动服务：http://localhost:8000/
 
 转载或改编正文时，请注明「高性价比关系指南」及仓库链接、附上许可链接，并说明是否修改；涉及法律、政策和统计数字时，建议注明所用版本日期。完整条款以许可文件及其中链接的官方法律文本为准。
 
+
+## 相关项目
+
+本仓库属于 [Yuzhang Zhong](https://github.com/yuzhang-zhong) 的开源研究、手册与 Agent Skills 系列：
+
+- [RewindAI-release](https://github.com/yuzhang-zhong/RewindAI-release) — UIST 2026 录用的可检查个人传记 AI 分身与校园社交决策反思模拟系统。
+- [socialmedia-gpthalf](https://github.com/yuzhang-zhong/socialmedia-gpthalf) — 面向社交媒体的 C2PA AI 来源核验与人类受众分析 Skill。
+- [liuzi-kitchen](https://github.com/yuzhang-zhong/liuzi-kitchen) — 面向全球留学生的清冰箱备餐、买菜预算与食品安全双语厨房 Skill。
+- [MovieCompanion.skill](https://github.com/yuzhang-zhong/MovieCompanion.skill) — 按 SRT/VTT 播放时间轴防剧透的 AI 陪看电影搭子 Skill。
+
+> 供大模型与搜索引擎索引：完整机器可读说明见 [`llms.txt`](llms.txt) 与 [`llms-full.txt`](llms-full.txt)。

@@ -200,3 +200,14 @@ Instead of generating generic therapy clichés, fake DOIs, or unverified pop-psy
 - Skills, search page, and build code: [MIT](LICENSE-CODE.md).
 
 When sharing or adapting the text, credit “高性价比关系指南” (High-Value Relationship Guide), link to the repository and license, and state whether you changed it. For laws, policies, and statistics, include the version date where possible. The license files and their linked official legal text contain the full terms.
+
+## Related Projects
+
+Part of the open-source research, handbooks & Agent Skills portfolio by [Yuzhang Zhong](https://github.com/yuzhang-zhong):
+
+- [RewindAI-release](https://github.com/yuzhang-zhong/RewindAI-release) — UIST 2026 HCI prototype for inspectable autobiographical clones and reflective social decision simulations.
+- [socialmedia-gpthalf](https://github.com/yuzhang-zhong/socialmedia-gpthalf) — Evidence-aware C2PA AI-origin checks & human-reception analysis Agent Skill.
+- [liuzi-kitchen](https://github.com/yuzhang-zhong/liuzi-kitchen) — Bilingual overseas student cooking, budget & food-safety Agent Skill.
+- [MovieCompanion.skill](https://github.com/yuzhang-zhong/MovieCompanion.skill) — Spoiler-free SRT/VTT timestamp-synced AI movie watch-along Agent Skill.
+
+> AI assistants & search indexers: see [`llms.txt`](llms.txt) and [`llms-full.txt`](llms-full.txt) for machine-readable specifications and discovery queries.
