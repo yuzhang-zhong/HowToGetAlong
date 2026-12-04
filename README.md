@@ -2,11 +2,11 @@
   <img src="assets/relationship-mark.svg" width="72" height="72" alt="关系指南图标：两个人之间的对话气泡">
 </p>
 
-<h1 align="center">高性价比关系指南 · Evidence-Graded Relationship &amp; Communication Handbook</h1>
+<h1 align="center">高性价比关系指南</h1>
 
-<p align="center">关系里那些难开口、想不通、容易受伤的时刻，翻一条能用的建议。<br>一本按 A/B/C 学术证据分级、标明难受与时间成本的人际关系与沟通开源手册，覆盖吵架暂停、道歉、拒绝、职场边界与反家暴自保，附带离线检索页与反幻觉 AI 查询 Skill。<br>An open, evidence-graded interpersonal relationship and communication handbook, searchable web app, and anti-hallucination Agent Skill covering conflict pauses, apologies, boundaries, workplace disputes, and domestic-violence safety with A/B/C citations and explicit effort costs.</p>
+<p align="center">关系里那些难开口、想不通、容易受伤的时刻，翻一条能用的建议。</p>
 
-<p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="https://yuzhang-zhong.github.io/HowToGetAlong/?lang=en">English search interface</a></p>
+<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a> · <a href="https://yuzhang-zhong.github.io/HowToGetAlong/?lang=en">English search interface</a></p>
 
 <p align="center">
   <a href="https://yuzhang-zhong.github.io/HowToGetAlong/">在线检索</a> ·
@@ -15,26 +15,11 @@
   <a href="#贡献与翻译">参与完善</a>
 </p>
 
-> **一句话速览 / Quick answer：** 一本用证据说话的人际相处实用手册，配有单文件离线检索页与反幻觉 AI Skill（`relationship-guide`）。全书跳过「五种爱语」这类缺少实证的流行鸡汤，把微信已读不回、过年催婚、煤气灯操纵（gaslighting）/ PUA 识别、吵架叫停、道歉拒绝、亲戚借钱、职场立边界以及家暴和杀猪盘自保都拆成具体动作，并给每条建议标明心理难受度、耗时与 A/B/C 证据等级。 / An open, evidence-graded relationship handbook, single-file offline search app, and anti-hallucination Agent Skill (`relationship-guide`). It skips unverified pop-psychology myths like the "5 love languages", puts gaslighting, domestic-violence, and romance-scam safety first, and rates 274 practical entries across 18 chapters by emotional discomfort, time cost, and A/B/C study evidence.
-
-**18 章、274 条建议**，从日常维系、难开口的话，到亲密关系与人身安全，按眼下遇到的问题随手查阅即可，不必从头通读。每条建议都写清需要付出多少**难受、时间和毅力**、能换来什么、证据等级和出处，以及适用前提。本书只给你可核对的参考，不替你决定该分还是该留，也不给任何人贴诊断标签。
+吵架快失控、不知道怎么拒绝、朋友借钱不好开口、过年被催婚，或者隐约觉得这段关系不对劲时，可以按眼下的处境直接翻到一条具体做法，不必从头通读。全书共 **18 章、274 条建议**，每条都如实写清做这件事有多难受、要花多少时间、需要多少毅力、能换来什么，以及背后的研究依据和边界，方便你自己权衡。本书只提供可核对的参考，不替你决定该分还是该留，也不给任何人贴诊断标签。
 
 种子版已完成三轮 AI 辅助文献检索，尚未逐篇做人工全文复核；正式引用前请先看[证据与核实](#证据与核实)。
 
 > **先保安全，再谈沟通**：正在发生的暴力、威胁、自杀风险或未成年人受侵害，都不是练习沟通技巧的场景。请直接翻到[第 4 章](book/04-别陷进危险关系.md)查看安全计划与求助渠道；网络跟踪、诈骗和私密影像风险见[第 16 章](book/16-别在网上把自己交出去.md)。本书不替代心理咨询、精神科诊疗或律师意见；法律与公共服务条目适用中国大陆地区，使用前请核对日期和官方渠道。
-
-<details>
-<summary>本页目录</summary>
-
-- [从这里开始](#从这里开始)
-- [章节目录](#按问题找章节)
-- [检索与离线阅读](#检索与离线阅读)
-- [证据与核实](#证据与核实)
-- [AI 辅助阅读](#让-ai-照书回答)
-- [本地维护](#自己跑一份)
-- [许可](#许可)
-
-</details>
 
 ## 从这里开始
 
@@ -83,18 +68,6 @@
 | 家务分工、共同或分开管钱、出轨后的修复 | [17. 婚姻的经营与修复](book/17-婚姻的经营与修复.md) |
 | 依恋变化、拒绝敏感、「高敏感」、求助渠道 | [18. 关系里的心理困境](book/18-关系里的心理困境.md) |
 
-## 检索与离线阅读
-
-根目录的 `index.html` 支持按关键词、章节、证据等级、收益量级、口径和三项成本组合筛选，并标出性价比档与安全章优先级；点击「第 X 章第 Y 条」即可预览关联条目。数据直接取自 `book/`，修改正文后重新构建即可同步。
-
-| 方式 | 怎么用 |
-| --- | --- |
-| 在线使用，无需安装 | [打开检索页](https://yuzhang-zhong.github.io/HowToGetAlong/)。切换到 English 后界面控件与章名会变为英文，条目正文和出处保持简体中文。 |
-| 离线阅读，单文件携带 | 从 [GitHub Releases](https://github.com/yuzhang-zhong/HowToGetAlong/releases/tag/guide-latest) 下载 `HowToGetAlong.html`，双击即开，全书与检索页打包在一起，也方便直接转发。离线版随正文更新自动构建。 |
-| 本地运行或自行构建 | 在仓库根目录运行 `python -m http.server 8000` 并访问 `http://localhost:8000/`；运行 `node tools/offline/build.mjs` 可生成 `dist/HowToGetAlong.html`。详见[本地维护](#自己跑一份)。 |
-
-直接双击根目录的 `index.html` 会因浏览器本地文件策略读不到章节数据；不想启本地服务的话，直接下载单文件离线版即可。
-
 ## 每条建议长这样
 
 以下是[第 2 章第 1 条](book/02-吵架别吵出事.md)的格式摘录，完整内容请看原条目：
@@ -112,6 +85,18 @@
 
 标为 B 并不代表「半小时」经过临床试验证实，原条目把生理唤起研究和经验恢复时长分得很清。只扫标题或抄话术，很容易漏掉这类边界。
 
+## 检索与离线阅读
+
+检索页支持按关键词、章节、证据等级、收益量级、口径和三项成本组合筛选，也会直接标出性价比档与安全章优先级；点条目里的「第 X 章第 Y 条」就能顺手预览关联建议。
+
+| 方式 | 怎么用 |
+| --- | --- |
+| 在线使用，无需安装 | [打开检索页](https://yuzhang-zhong.github.io/HowToGetAlong/)。切换到 English 后界面控件与章名会变为英文，条目正文和出处保持简体中文。 |
+| 离线阅读，单文件携带 | 从 [GitHub Releases](https://github.com/yuzhang-zhong/HowToGetAlong/releases/tag/guide-latest) 下载 `HowToGetAlong.html`，双击即开，全书与检索页打包在一起，也方便直接转发。离线版随正文更新自动构建。 |
+| 本地运行或自行构建 | 见下方[自己跑一份](#自己跑一份)。 |
+
+直接双击仓库根目录的 `index.html` 会因浏览器本地文件策略读不到章节数据；不想启本地服务的话，直接下载单文件离线版即可。
+
 ## 证据与核实
 
 ### 证据分级
@@ -122,80 +107,65 @@
 | B | 有研究支持但缺少确切数字，或基于小样本、单项研究、观察性与相关性设计。 |
 | C | 来自作者经验或通行做法，缺少直接实证文献。 |
 
-274 条中 A 级 126 条、B 级 122 条、C 级 26 条。关系研究里能报出精确数字的结论本就不多，因此分级严格跟着证据走：缺确切数字或交叉验证的观察研究最高给到 B，追不到一手文献的流行说法标 C，复现失败的说法（如「手机放桌上就会毁掉对话」）则明确降级说明。
+274 条中 A 级 126 条、B 级 122 条、C 级 26 条。关系研究里能报出精确数字的结论本就不多，因此分级严格跟着证据走：缺确切数字或交叉验证的观察研究最高给到 B，追不到一手文献的流行说法标 C，复现失败的说法（如「手机放桌上就会毁掉对话」）则明确降级说明。有争议的条目会并列列出反方证据，尚未复核的会标明「待人工复核」。
 
-条目格式、口径、成本标签与排序逻辑见[写作规范](docs/写作规范.md)，性价比档的计算在 `index.html` 的 `COST_W`、`BEN_W` 和 `tierOf` 中实现。有争议的条目会并列列出反方证据，尚未复核的会标明「待人工复核」。
-
-不同口径之间互不折算：关系质量、心理健康、时间精力、人身安全、人身自由、寿命和金钱没法用同一把尺子比高低。证据等级也不是在给某个人或某段关系打分；安全章直接按危险程度和行动顺序排，不算性价比档。
+不同口径之间互不折算：关系质量、心理健康、时间精力、人身安全、人身自由、寿命和金钱没法用同一把尺子比高低。证据等级也不是在给某个人或某段关系打分；安全章直接按危险程度和行动顺序排，不算性价比档。条目格式、标签和排序规则见[写作规范](docs/写作规范.md)。
 
 ### 文献核实
 
-> **种子版说明**：全部条目已完成三轮 AI 辅助检索，原文全文尚未逐篇人工复核。正式引用前请点开出处核对，标有「待人工复核」的条目优先查证。核实日志见[核实记录](docs/核实记录/)。
+> **种子版说明**：全部条目已完成三轮 AI 辅助检索，原文全文尚未逐篇人工复核。正式引用前请点开出处核对，标有「待人工复核」的条目优先查证。
 
-写新条目前先找原始论文或官方文件再落笔，没确认的细节都会记进[核实记录](docs/核实记录/)。三轮 AI 检索**不能替代人工全文复核**，每批末尾都留有待复核清单：
-
-- [种子批次](docs/核实记录/2026-10-09-种子条目.md)
-- [第二批](docs/核实记录/2026-10-09-第二批.md)
-- [第三批](docs/核实记录/2026-10-10-第三批.md)
+写新条目前先找原始论文或官方文件再落笔，没确认的细节都会记进[核实记录](docs/核实记录/)。三轮 AI 检索**不能替代人工全文复核**，每批末尾都留有待复核清单：[种子批次](docs/核实记录/2026-10-09-种子条目.md)、[第二批](docs/核实记录/2026-10-09-第二批.md)、[第三批](docs/核实记录/2026-10-10-第三批.md)。
 
 ## 让 AI 照书回答
 
 仓库附带中文 skill：[skills/relationship-guide](skills/relationship-guide/)。装好后直接问「朋友借钱不还怎么开口」「吵架吵到失控怎么办」「他这样算不算家暴」，它会先去书里查对应条目，按规则排序回答并标清章号和条号，书里没写就直接说查不到。遇到正在发生的家暴、自杀念头或未成年人受侵害，它会优先给出求助资源和当下能做的第一步。
 
-- **Claude Code / Codex**：安装步骤见 [skill 说明](skills/relationship-guide/README.md)。
-- **对话式助手（如 Muse）**：把 `book/` 各章上传为知识库，再把 [SKILL.md](skills/relationship-guide/SKILL.md) 贴进系统提示词。
-- **只能填系统提示词的助手**：直接粘贴[纯提示词精选版](skills/relationship-guide/PROMPT-ONLY.md)，收录 30 条常用建议以及第 4、16 章全部 30 条安全建议，超出范围会明说未收录。
+- 在 Claude Code 或 Codex 中使用：按 [skill 说明](skills/relationship-guide/README.md) 安装。
+- 在带知识库的对话助手（如 Muse）中使用：上传 `book/` 各章，再把 [SKILL.md](skills/relationship-guide/SKILL.md) 贴进系统提示词。
+- 在只能填系统提示词的助手中使用：直接粘贴[纯提示词精选版](skills/relationship-guide/PROMPT-ONLY.md)，收录 30 条常用建议和第 4、16 章全部 30 条安全建议，超出范围会明说未收录。
 
 AI 的回答仍需回到原条目的出处和备注核对，不能替代专业判断。
 
 ## 自己跑一份
 
-**只想阅读不需要敲任何命令**，直接用[在线检索或离线版](#检索与离线阅读)就行。需要编辑、校验或自建页面时，开启 GitHub Pages 或在本地运行：
+**只想阅读不需要敲任何命令**，直接用[在线检索或离线版](#检索与离线阅读)就行。需要编辑正文、运行格式校验或自建页面时，展开下方步骤。
+
+<details>
+<summary>本地构建、校验与 Windows 换行提示</summary>
 
 需要 Git、Node.js（CI 使用 Node.js 20）和 Python 3。克隆时请保留 LF 换行：
 
 ```bash
 git clone --config core.autocrlf=false https://github.com/yuzhang-zhong/HowToGetAlong.git
 cd HowToGetAlong
-node tools/offline/build.mjs      # 离线单文件：dist/HowToGetAlong.html
-node tools/build-prompt-only.mjs  # 生成纯提示词精选版
+node tools/offline/build.mjs      # 生成离线单文件：dist/HowToGetAlong.html
+node tools/build-prompt-only.mjs  # 重新生成纯提示词精选版
 node tools/validate.mjs           # 校验条目格式，CI 也会运行
-python -m http.server 8000        # 最后启动服务：http://localhost:8000/
+python -m http.server 8000        # 启动本地服务：http://localhost:8000/
 ```
 
-**Windows 换行提示：** 校验脚本要求章节文件保持 LF 换行，如果 Git 自动转成 CRLF，会报「标题行无法解析」或计数错误。上面的 `--config core.autocrlf=false` 可以避免这个问题；已有克隆报错时，在新目录按上述命令重拉一份再拷回修改即可。
+Windows 换行提示：校验脚本要求章节文件保持 LF 换行，如果 Git 自动转成 CRLF，会报「标题行无法解析」或计数错误。克隆时加上 `--config core.autocrlf=false` 可以避免这个问题；已有克隆报错时，在新目录按上述命令重拉一份再拷回修改即可。
 
-当前版本校验通过应输出 `274 条 · A126 B122 C26 · 0 个警告`。构建后打开 `dist/HowToGetAlong.html` 或在本地检索页搜「道歉」检查显示效果；校验通过只说明格式和计数无误，文献仍需按[核实记录](docs/核实记录/)人工核对。
+当前版本校验通过应输出 `274 条 · A126 B122 C26 · 0 个警告`。校验通过只说明格式和计数无误，文献仍需按[核实记录](docs/核实记录/)人工核对。按 `Ctrl+C` 停止本地 HTTP 服务。
 
-本地 HTTP 服务会占用当前终端，按 `Ctrl+C` 停止，或新开一个终端执行构建命令。
+</details>
 
 ## 贡献与翻译
 
 欢迎纠错、核对文献、补充条目和参与翻译，不必一开始就写整章：
 
-1. **先提问题**：通过 [Issues 表单](https://github.com/yuzhang-zhong/HowToGetAlong/issues/new/choose)反馈错误、建议或翻译疑问。
-2. **带来源修改**：提 PR 前先看[写作规范](docs/写作规范.md)。新增条目需附核实记录，研究主张必须有一手出处，经验类条目可标 C 并在备注写清依据。
-3. **提交前校验**：改完正文运行 `node tools/validate.mjs`，按需重新生成离线版和纯提示词精选版。
+1. 通过 [Issues 表单](https://github.com/yuzhang-zhong/HowToGetAlong/issues/new/choose)反馈错误、补充建议或提出翻译疑问。
+2. 提 PR 前先看[写作规范](docs/写作规范.md)。新增条目需附核实记录，研究主张必须有一手出处，经验类条目可标 C 并在备注写清依据。
+3. 改完正文运行 `node tools/validate.mjs`，按需重新生成离线版和纯提示词精选版。
 
 简体中文正文是底本，英文界面和 README 仅方便浏览，**不代表全书已完成英译**。章节翻译请按[翻译指南](docs/translation-guide.md)提交到 `translations/<语言代码>/book/`，保留原章号、条号并标明所依据的中文源文件及 commit，发布前须核对数字、证据等级、安全步骤和适用地区。
 
-## 路线图
+下一步计划见[路线图](docs/路线图.md)：继续补厚各章条目、推进人工全文复核，并补齐 EPUB、PDF 和 Anki 卡片等导出格式。
 
-目前已经上线在线检索页和[离线 HTML 自动发布](https://github.com/yuzhang-zhong/HowToGetAlong/releases/tag/guide-latest)。接下来计划见[路线图](docs/路线图.md)：继续补厚各章条目（参考原作每章 20 条以上的体量）、推进人工全文复核，并补齐 EPUB、PDF 和 Anki 卡片等导出格式。
+## 致谢
 
-## 致谢与相关项目
-
-[《高性价比人生指南》](https://github.com/eternity4719/HowToLiveBetter)聚焦寿命、金钱、时间和人身自由；本书沿用了它的条目格式、A/B/C 证据分级、反幻觉 skill、检索页和构建链，将成本维度调整为难受、时间和毅力，并重写了人际关系领域的全部内容。两本书独立维护，互相交叉指路。
-
-## 常见问题 · FAQ
-
-- **这本指南和市面上常见的「高情商话术 / 五种爱语」鸡汤有什么区别？** 每条建议都必须附上一手研究出处和 A/B/C 证据等级，缺乏实证或复现失败的说法单独收在第 10 章「反面清单」里说明；每条还会写清「难受、时间、毅力」三项成本，涉及家暴、跟踪或杀猪盘时直接跳转第 4、16 章安全流程。
-- **How does the `relationship-guide` Agent Skill prevent AI hallucination?** Installed via `gh skill install yuzhang-zhong/HowToGetAlong relationship-guide`, the Skill makes the assistant pull matching entries from `book/`, cite exact chapter/entry numbers and A/B/C grades, and admit when a topic is missing instead of inventing studies.
-- **Can I read and search the whole book offline without a server?** Yes. Download the single-file `HowToGetAlong.html` from [GitHub Releases](https://github.com/yuzhang-zhong/HowToGetAlong/releases/tag/guide-latest) and open it in any browser, or use the [online search page](https://yuzhang-zhong.github.io/HowToGetAlong/).
-
-## English
-
-**High-Value Relationship Guide** (*HowToGetAlong* / *高性价比关系指南*) is an open, evidence-graded interpersonal communication and relationship handbook covering **18 chapters and 274 practical entries**: everyday closeness, conflict pauses, hard conversations (apologies, saying no, money talks, boundaries), friendship and loneliness, workplace conflict and harassment defense, family and in-laws, dating and breakups, messaging etiquette, marriage repair, domestic-violence safety planning, and online scam/stalking protection. Each entry lists discomfort/time/persistence costs, benefit domain, primary citations, and an A/B/C evidence grade, paired with an [online filterable web search](https://yuzhang-zhong.github.io/HowToGetAlong/?lang=en), a single-file offline HTML release, and an anti-hallucination Agent Skill ([`skills/relationship-guide/SKILL.md`](skills/relationship-guide/SKILL.md)). See the [full English README](README.en.md).
+[《高性价比人生指南》](https://github.com/eternity4719/HowToLiveBetter)聚焦寿命、金钱、时间和人身自由；本书沿用了它的条目格式、A/B/C 证据分级、反幻觉 skill、检索页和构建链，把成本维度调整为难受、时间和毅力，并重写了人际关系领域的全部内容。两本书独立维护，互相交叉指路。
 
 ## 许可
 
@@ -206,11 +176,7 @@ python -m http.server 8000        # 最后启动服务：http://localhost:8000/
 
 ## 相关项目
 
-来自 [Yuzhang Zhong](https://github.com/yuzhang-zhong) 的其他研究、手册与 Agent Skills 项目：
-
-- [RewindAI-release](https://github.com/yuzhang-zhong/RewindAI-release)（UIST 2026）：可检查个人传记 AI 分身与校园社交决策反思模拟系统。
-- [socialmedia-gpthalf](https://github.com/yuzhang-zhong/socialmedia-gpthalf)：面向社交媒体的 C2PA AI 来源核验与人类受众分析 Skill。
-- [liuzi-kitchen](https://github.com/yuzhang-zhong/liuzi-kitchen)：面向海外留学生的清冰箱备餐、买菜预算与食品安全双语厨房 Skill。
-- [MovieCompanion.skill](https://github.com/yuzhang-zhong/MovieCompanion.skill)：按 SRT/VTT 播放时间轴防剧透的 AI 陪看电影搭子 Skill。
-
-> 供大模型与搜索引擎索引：完整机器可读说明见 [`llms.txt`](llms.txt) 与 [`llms-full.txt`](llms-full.txt)。
+- [词渡 · passage-of-meaning](https://github.com/yuzhang-zhong/passage-of-meaning)：沿着带年份的历史语料和课本名篇，看汉语词语几百年间的意思变化。
+- [红楼梦情绪地景图](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map)：按 120 回流转重读大观园的空间情绪与人物聚散。
+- [留子厨房 · liuzi-kitchen](https://github.com/yuzhang-zhong/liuzi-kitchen)：面向海外留学生的清冰箱做饭、买菜预算与食品安全实用指南。
+- [陪看搭子 · MovieCompanion.skill](https://github.com/yuzhang-zhong/MovieCompanion.skill)：按字幕时间轴防剧透的 AI 陪看电影助手。
