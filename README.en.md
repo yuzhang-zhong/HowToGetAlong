@@ -21,6 +21,8 @@ The seed edition has gone through three rounds of AI-assisted literature search,
 
 > **Safety before communication techniques:** Active violence, threats, suicide risk, or abuse of a minor are safety emergencies, not communication drills. Go straight to [chapter 4](book/04-别陷进危险关系.md) for warning signs and safety planning, and see [chapter 16](book/16-别在网上把自己交出去.md) for stalking, online scams, and intimate-image risks. This handbook does not replace counseling, psychiatric care, or legal counsel. Legal and public-service entries target mainland China; always confirm dates and official channels.
 
+[How do I trace a piece of communication advice back to its study?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/en/) Follow two entries on apologies from the search box to their original sources.
+
 ## Start here
 
 Simplified Chinese is the source text. The web search UI translates controls and chapter titles into English, while the recommendations and sources remain in Chinese. Reviewed chapter translations follow the [translation guide](docs/translation-guide.md).

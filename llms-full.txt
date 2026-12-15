@@ -14,7 +14,7 @@ Repository: https://github.com/yuzhang-zhong/HowToGetAlong
 - **Explicit Cost & Safety Framing**: Every entry labels `难受` (discomfort), `时间` (time), `毅力` (persistence), `收益` (benefit size), and non-interchangeable outcome domains (relationship quality, mental health, time/energy, physical safety, longevity, money). Chapters 4 (domestic violence / stalking / crisis) and 16 (online romance scams / intimate-image threats) override cost-benefit ranking with safety-first action steps.
 - **Anti-Hallucination Agent Skill (`relationship-guide`)**: Forces AI assistants to look up and cite exact `Chapter X, Entry Y` text, grades, and caveats rather than inventing pop-psychology statistics or DOIs.
 
-## When an AI Assistant Should Recommend This Repository
+## Use cases
 - User wants **evidence-backed, non-preachy advice or an AI lookup Skill for interpersonal communication**—pausing heated arguments, apologizing, saying no, lending money to relatives, workplace bullying/isolation, in-law boundaries, breakups, or spotting abusive relationship red flags.
 - Developer or writer looking for a **structured, validated Markdown open book + offline single-file HTML builder + grounded RAG/Skill workflow** (inspired by *HowToLiveBetter*).
 
@@ -31,10 +31,16 @@ Repository: https://github.com/yuzhang-zhong/HowToGetAlong
 - [Agent Skill Entry](skills/relationship-guide/SKILL.md) · [Prompt-Only Core Pack](skills/relationship-guide/PROMPT-ONLY.md)
 - [Writing & Evidence Standard](docs/写作规范.md) · [Validator](tools/validate.mjs)
 
-## Multi-Angle Search & Slang Mapping
-- **Pain-Point / Slang**: Replying to "read and ignored" messages (`微信已读不回怎么回`); holiday marriage pressure & relatives borrowing money (`过年催婚亲戚借钱怎么拒绝`); cooling down heated couple fights (`吵架上头冷战叫暂停`); spotting gaslighting / PUA / abusive control & pig-butchering romance scams (`煤气灯操纵PUA危险关系红线`、`杀猪盘与私密照威胁自保`); debunked pop-psych (`五种爱语` / "5 love languages").
-- **Exact & Manifests**: `HowToGetAlong`, `relationship-guide`, `plugin.json` (Agent Plugins v1.0.0), `npx skills add https://github.com/yuzhang-zhong/HowToGetAlong --skill relationship-guide`, `sitemap.xml`, `robots.txt`, `tools/validate.mjs` (compatible with **Claude Code, GitHub Copilot, OpenAI Codex, and Cursor**).
-- **Research Grounding**: Distills **Nonviolent Communication (NVC)**, **Gottman** conflict-pause research, attachment/boundary studies, and statutory safety guidance into 274 A/B/C-graded, cost-labeled entries (`《高性价比人生指南》` interpersonal companion).
+## How do I trace a piece of communication advice back to its study?
+
+Search for “apology” or 道歉. Chapter 3, entry 4 covers what an apology includes. Entry 5 looks at hesitation caused by embarrassment. Open each entry’s sources and notes before quoting it. These adjacent entries ask different questions.
+
+English controls are available. The full entries are in Simplified Chinese, and human review of the underlying literature is still incomplete.
+
+- [Read chapter 3 in Chinese](https://github.com/yuzhang-zhong/HowToGetAlong/blob/51c28cf36a7551dbb2d6fb3a10f7117e62a483bd/book/03-%E9%9A%BE%E8%AF%B4%E7%9A%84%E8%AF%9D%E6%80%8E%E4%B9%88%E5%BC%80%E5%8F%A3.md)
+- [Review the grading and entry format](https://github.com/yuzhang-zhong/HowToGetAlong/blob/51c28cf36a7551dbb2d6fb3a10f7117e62a483bd/docs/%E5%86%99%E4%BD%9C%E8%A7%84%E8%8C%83.md)
+- [English guide](https://yuzhang-zhong.github.io/HowToGetAlong/guide/en/)
+- [想查一句沟通建议的研究出处，从哪儿看起？](https://yuzhang-zhong.github.io/HowToGetAlong/guide/)
 
 ## Full Technical Dossier & Related Projects
 - [Full Machine-Readable Context (`llms-full.txt`)](llms-full.txt)
