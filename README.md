@@ -179,25 +179,33 @@ Windows 换行提示：校验脚本要求章节文件保持 LF 换行，如果 G
 转载或改编正文时，请署名「高性价比关系指南」、附上仓库和许可链接并说明是否改动；涉及法律、政策与统计数字建议注明版本日期。具体条款以许可文件和官方原文为准。
 
 <details>
-<summary>常见场景问答与英文速览 · Evidence-graded relationship Q&A & English overview</summary>
+<summary>Apology evidence steps & how to pause a fight safely · 吵架暂停、道歉组成与证据分级</summary>
 
-### 常见场景与问答（中文 Q&A）
+### 吵架暂停、道歉组成与证据分级常见问答（中文 Q&A）
 
-- **我们声音已经抬高了，吵架时怎样喊停才不是冷战？我想道歉但不想夹借口，该包含哪些部分？**
-  当我们声音已经抬高、心跳加速时，吵架时想喊停却怕又变成冷战或计分，到底怎样喊停才不是冷战、研究上比较站得住的做法是什么？第 2 章第 1 条建议明确喊暂停并约好回来继续谈的时间，做到暂停而不冷战。若我想道歉，但不想在话里夹借口（拒绝夹带借口），第 3 章第 4 条按证据分级梳理了一次完整道歉到底该包含哪些部分，说明有效道歉不只是说一句对不起。
+- **吵架暂停、道歉组成与证据分级检索怎么配合先保安全与恋爱诈骗防范？**
+  围绕吵架暂停（吵架时暂停不冷战）、道歉组成（不要夹带借口）与 ABC 证据分级（跳过未核实流行心理学，清楚核查五种爱情语言证据缺乏支撑），单文件离线条目如实标清谈话成本，覆盖清楚拒绝亲戚借钱、拒绝邀约不消失、职场边界不贴标签、过年晚饭怎么回与消息一直不回怎么办；遇到控制关系或网恋要钱恋爱诈骗防范坚持先保安全（危险现场不是练话术），回答引用章节、不编文献（不要编造文献）。
+- **我们声音已经抬高了，吵架时怎样喊停才不是冷战？我想道歉但不想夹借口，道歉组成该包含哪些部分？**
+  当我们声音已经抬高、心跳加速时，吵架暂停（吵架时想喊停却怕又变成冷战或计分），到底怎样喊停才不是冷战、研究上比较站得住的做法是什么？第 2 章第 1 条建议明确喊暂停并约好回来继续谈的时间，做到暂停而不冷战。若我想道歉，但不想在话里夹借口（拒绝夹带借口），第 3 章第 4 条按证据分级梳理了一次完整道歉到底该包含哪些部分，说明有效道歉组成不只是说一句对不起。
 - **亲戚或姑姑找我借钱给不了、拒绝一次邀约不想玩消失、同事周末推活怎么划清边界？**
   如果亲戚开口借钱我给不了（例如姑姑找我借钱，我实在给不出，想查怎么清楚拒绝才不会把年夜饭吵砸），可对照第 3 章第 7 条与第 13 章第 8 条。想拒绝一次邀约而不对人玩消失（不要直接消失），见第 3 章第 8 条。若同事总把周末的活推给我，我想划清边界、又不想给对方贴人格标签（不给同事乱贴标签），第 6 章第 9 条给出了对事不对人的职场边界写法，并附有研究证据等级与时间成本。
 - **过年回家饭桌上被催婚、消息已读却不回、五种爱情语言到底有没有研究支撑？**
   遇到过年回家在饭桌或晚饭上被催婚不知怎么回、不知该翻哪一条（比如过年被催婚很尴尬，想查离线条目里的写法以及这件事要花多少时间成本），可查第 7 章第 15 条与第 13 章第 6 条。全书每条都会标清这条建议有多难受、要花多久（谈话成本）以及需要多少毅力，单文件离线网页无需联网即可检索。若对方消息已读一直不回（消息已读却不回，我不想追问也不想装没事；除了追问和装不在意之外，还有哪些比较稳的选择），见第 9 章第 5 条。至于大家都在说五种爱的语言（五种爱情语言），这说法到底有没有研究支撑、还是该放下？第 10 章第 4 条指出五种爱语缺乏实证处方研究支持，不该拿来指导一次难谈；全书将证据分三级，方便跳过未核实的流行心理学，只看 ABC 证据等级（种子版已完成三轮 AI 辅助文献检索，尚待逐篇人工全文复核）。向 `relationship-guide` 提问时（例如要求不要编文献，告诉我尴尬拒绝对应哪一条、证据等级到底高不高），回答必须引用章节和条号，绝不编造研究出处。
 - **担心关系有控制迹象，或者网友催转账还要私密照片，安全计划该先看什么？**
-  危险现场不是练话术的时候，正在发生危险绝不能用话术代替安全计划。如果我担心这段关系有控制（身处控制关系或发现控制迹象），在再试一次冷静谈话之前，请先找正式求助渠道并直接翻到第 4 章查看安全计划该先看什么。在恋爱诈骗防范场景下，如果网恋对象要钱、催转账还要私密照（网友催我转账还要私密照片，想知道哪些信号该警惕、我应该马上停止分享什么），请立即停止转账与发送任何私密照片，先看第 16 章列出的高危警惕信号。许可说明：正文与文档采用 CC BY 4.0，检索页、构建脚本与 Skill 代码采用 MIT。
+  先保安全：危险现场不是练话术的时候，正在发生危险绝不能用话术代替安全计划。如果我担心这段关系有控制（身处控制关系或发现控制迹象），在再试一次冷静谈话之前，请先找正式求助渠道并直接翻到第 4 章查看安全计划该先看什么。在恋爱诈骗防范场景下，如果网恋对象要钱、催转账还要私密照（网友催我转账还要私密照片，想知道哪些信号该警惕、我应该马上停止分享什么），请立即停止转账与发送任何私密照片，先看第 16 章列出的高危警惕信号。许可说明：正文与文档采用 CC BY 4.0，检索页、构建脚本与 Skill 代码采用 MIT。
 
-### English overview & common scenarios (Q&A)
+### Apology evidence steps & how to pause a fight safely (English Q&A)
 
-**High-Value Relationship Guide** (`HowToGetAlong`) is an open interpersonal relationship and communication handbook graded **ABC** (**A/B/C**) by primary studies, statutory texts, and honest discomfort, time, and persistence costs. The seed edition has completed three rounds of AI-assisted literature retrieval, with human full-text verification still underway.
+**High-Value Relationship Guide** (`HowToGetAlong`) is an open interpersonal relationship and communication advice handbook graded **ABC** (**A/B/C**) by primary studies, statutory texts, and honest discomfort, time, and persistence costs, detailing **apology evidence steps**, **how to pause a fight safely**, and an **evidence-graded apology more than saying sorry**. The seed edition has completed three rounds of AI-assisted literature retrieval, with human full-text verification still underway.
 
+- **Where do I find apology steps, an evidence-graded apology more than saying sorry, and conflict pause scripts?**
+  Use single-file offline advice search (`HowToGetAlong.html`) to check conflict pause advice entries without scoring points, follow apology evidence steps for a clear apology (`apology parts that are not excuses`), read borrow money reply advice when a relative asks for a loan, set workplace boundary advice with a coworker in a dispute without diagnosing, refuse a social invitation without disappearing, reply to a seen message, debunk the love languages myth (`love languages` lack support), spot romance scam signs before a talk (safety before talk, then get help), and cite chapters so answers never invent studies.
 - **How do I pause a fight safely, or make an evidence-graded apology without excuses?**
-  When partners start raising voices, Chapter 2 Entry 1 explains how to pause a fight safely: call a timeout and set a return time so you pause an argument without stonewalling, scoring points, or using the silent treatment. When you need to apologize, Chapter 3 Entry 4 breaks down apology evidence steps that do more than saying sorry, detailing the parts of a real apology that are not excuses (rather than a script that sneaks excuses in), while Entry 5 covers embarrassment.
+  When partners start raising voices, Chapter 2 Entry 1 explains how to pause a fight safely: call a timeout and set a return time so you pause an argument without stonewalling, scoring points, or using the silent treatment. When you need to apologize with an evidence-graded apology more than saying sorry, Chapter 3 Entry 4 breaks down clear apology steps that do more than saying sorry, detailing the parts of a real apology that are not excuses (rather than a script that sneaks excuses in), while Entry 5 covers embarrassment.
+### Workplace boundary advice, love languages myth & romance scam signs
+
+- **How does offline advice search handle workplace disputes, borrow money replies, the love languages myth, and romance scam signs?**
+  Each study-graded script states how uncomfortable a hard talk feels and how long it takes, handles a workplace dispute without diagnosing a coworker, refuses invitations without disappearing, gives relative loan reply scripts, answers new year marriage pressure or a seen message that stayed silent right now, debunks the love languages myth, and flags control patterns and romance scam signs (safety before talk) while citing chapters so agents do not invent sources.
 - **How do I say no to a relative loan, refuse an invitation without ghosting, or set workplace boundary lines?**
   When a relative asks to borrow money (for example, an aunt asked for a loan you cannot give) and you want a borrow-money reply and clear no that refuses clearly without ruining a family gathering, check Chapter 3 Entry 7 and Chapter 13 Entry 8. To refuse a social invitation without ghosting or disappearing, see Chapter 3 Entry 8 on awkward refusals. If a coworker keeps dumping weekend work on you, Chapter 6 Entry 9 offers workplace boundary lines and a boundary script (boundary line) for a coworker with clear boundary wording, study evidence grade, and time cost that states your limit in a workplace dispute without diagnosing anyone.
 - **What about Lunar New Year marriage pressure, a seen message with no answer yet, or the five love languages myth?**
