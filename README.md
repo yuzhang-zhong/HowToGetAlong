@@ -215,6 +215,8 @@ Windows 换行提示：校验脚本要求章节文件保持 LF 换行，如果 G
 - **When does safety planning come before a relationship talk or online sharing?**
   Safety before talk: if you think "I am worried my relationship is controlling", want to spot control patterns and signs of control in a relationship and then get help, or face danger at home, danger at home means safety planning (a concrete safety plan before any relationship talk in Chapter 4, prioritized strictly by danger rather than effort-payoff tiers), not a better communication script. Likewise, if someone you met online is rushing money or asking for private photos, Chapter 16 covers romance scam signs, warning signs, and red flags before sharing private photos. Dual license: handbook text (`book/`, `docs/`) is [CC BY 4.0](LICENSE-CONTENT.md); code and skill (`skills/`, `tools/`) are [MIT](LICENSE-CODE.md).
 
+Install the relationship-guide anti-hallucination handbook skill in Claude Code or Codex to look up cited chapters across this conflict pause, apology, boundaries, and domestic-violence guide without fabricated studies.
+
 ```bash
 gh skill install yuzhang-zhong/HowToGetAlong relationship-guide
 npx skills add https://github.com/yuzhang-zhong/HowToGetAlong --skill relationship-guide
