@@ -64,3 +64,8 @@ English controls are available. The full entries are in Simplified Chinese, and 
 - [How do I use the filters without a connection?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#offline) Download HowToGetAlong.html from the offline release. Open that file and filter by time, discomfort and persistence. The repository’s index.html loads chapter files separately and needs a local server.
 - [Can an English reader check a Mandarin reference?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#language) Switch the search controls to English. Keep the Chinese entry number, study citation and qualifications together when translating an excerpt. The full book remains in Simplified Chinese.
 - [What should a handbook agent return?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#lookup) Ask the relationship-guide skill for the chapter, entry number, evidence grade and relevant caveat. Open the full entry to check the answer. A missing citation is a reason to leave the claim unresolved.
+
+## Interactive example
+
+- [Who gets the next turn?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#exhibit) Follow two friends through four panels. Try describing only what is visible before deciding what either character meant.
+- [Source for the example](https://github.com/yuzhang-zhong/HowToGetAlong/blob/5eb7f3ce88770c09e1c6b73d86adeb6a62a7357e/assets/four-panel-friendship.png)

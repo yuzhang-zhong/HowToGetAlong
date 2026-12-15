@@ -42,7 +42,7 @@ Simplified Chinese is the source text. The web search UI translates controls and
 <summary>An everyday example: receiving a friend's good news</summary>
 
 <p align="center">
-  <img src="assets/four-panel-friendship.png" width="900" alt="Two friendly robots share and celebrate good news in a four-panel comic">
+  <a href="assets/four-panel-friendship.png"><img src="assets/four-panel-friendship.png" width="480" alt="Two friendly robots share and celebrate good news in a four-panel comic"></a>
 </p>
 
 Responding actively to a friend's good news. See [chapter 1, item 4](book/01-别让关系慢慢变淡.md).

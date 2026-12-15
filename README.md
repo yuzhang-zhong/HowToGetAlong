@@ -40,7 +40,7 @@
 <summary>看一则日常互动：认真回应朋友的好消息</summary>
 
 <p align="center">
-  <img src="assets/four-panel-friendship.png" width="900" alt="四格漫画：一台机器人看到朋友的好消息后放下手机、认真倾听、追问细节，最后两台机器人一起笑起来">
+  <a href="assets/four-panel-friendship.png"><img src="assets/four-panel-friendship.png" width="480" alt="四格漫画：一台机器人看到朋友的好消息后放下手机、认真倾听、追问细节，最后两台机器人一起笑起来"></a>
 </p>
 
 机器人朋友也会认真接住好消息。见第 1 章第 4 条：[认真回应对方报来的好消息](book/01-别让关系慢慢变淡.md)。
