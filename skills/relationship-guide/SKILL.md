@@ -1,6 +1,6 @@
 ---
 name: relationship-guide
-description: "Evidence-graded handbook & anti-hallucination AI lookup Skill for everyday interpersonal relationship and communication problems (High-Value Relationship Guide / 《高性价比关系指南》, 18 chapters, 274 A/B/C cited tips): how to pause a heated argument, apologize, say no, set boundaries at work or with family, handle relatives borrowing money, and spot domestic-violence or scam red flags—rating discomfort, time cost, and study evidence level. 用《高性价比关系指南》回答人际相处与怎么说话问题：吵架叫停、怎么道歉、怎么拒绝、立边界、亲戚借钱、职场排挤与危险关系家暴自保，按难受/时间/毅力成本与A/B/C证据等级排序，注明章条，不瞎编。"
+description: "An evidence-graded A/B/C relationship & communication handbook and offline HTML search & anti-hallucination skill (《高性价比关系指南》, 18 chapters, 274 entries; CC BY 4.0 book text, MIT skill/code) rating emotional discomfort & time cost and persistence: covers conflict pause when heart rate spikes (timeout without stonewalling), apology components without excuses, workplace boundary lines without personality labels, how to refuse a relative's loan clearly without a holiday fight, Lunar New Year marriage pressure, read-no-reply messages, love-languages myth checks, and gaslighting, romance scams, and domestic-violence safety first (citing exact chapter/entry, never inventing DOIs). 查《高性价比关系指南》回答人际沟通问题：吵架心跳加速暂停不冷战、完整道歉组成不夹借口、拒绝亲戚借钱与邀约不消失、职场划边界、过年催婚、已读不回、煤气灯与网恋诈骗家暴先保安全，标明难受/时间/毅力成本与A/B/C证据等级，注明章条不瞎编文献。"
 license: MIT
 ---
 

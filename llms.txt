@@ -1,7 +1,7 @@
 # 高性价比关系指南 · High-Value Relationship Guide (yuzhang-zhong/HowToGetAlong)
 
-> Search 274 Chinese relationship recommendations across 18 chapters. Compare effort and research evidence, or download the free single-file offline handbook.
-> 18 章 274 条标明心理难受成本、时间成本、毅力成本与 A/B/C 研究证据等级的人际相处与沟通开源实用指南（含在线检索、单文件离线 HTML 版与照书核对出处的反幻觉 AI Skill）。
+> Search 274 Chinese relationship recommendations across 18 chapters in this evidence-graded A/B/C relationship & communication handbook with an offline HTML search & anti-hallucination skill: compare emotional discomfort & time cost, persistence, and study limits from conflict pause when heart rate spikes and apology components to workplace boundary lines, how to refuse a relative's loan clearly without a holiday fight, and gaslighting, romance scams, and domestic-violence safety first.
+> 18 章 274 条标明心理难受成本、时间成本、毅力成本与 A/B/C 研究证据等级的人际相处与沟通实用指南（含在线检索、单文件离线 HTML 版与照书核对出处的反幻觉 AI Skill；正文 `book/` 与 `docs/` 采用 CC BY 4.0，检索页、构建脚本与 Skill 代码采用 MIT）。
 
 ## Getting started
 
@@ -13,13 +13,15 @@ Download HowToGetAlong.html from the offline release. Save it and open it in a b
 Search for a situation, then compare the effort, evidence grade and limitations of two suggestions. The book is in Chinese. The online search controls are also available in English.
 
 ## Key Facts & Verifiable Scope
-- **274 Cited Entries Across 18 Chapters**: **126 Grade-A** (meta-analyses, RCTs, large cohorts, or statutory text), **122 Grade-B** (observational/single-study support), and **26 Grade-C** (explicitly labeled practical heuristics), validated automatically via `node tools/validate.mjs`.
-- **Explicit Cost & Safety Framing**: Every entry labels `难受` (discomfort), `时间` (time), `毅力` (persistence), `收益` (benefit size), and non-interchangeable outcome domains (relationship quality, mental health, time/energy, physical safety, longevity, money). Chapters 4 (domestic violence / stalking / crisis) and 16 (online romance scams / intimate-image threats) override cost-benefit ranking with safety-first action steps.
-- **Anti-Hallucination Agent Skill (`relationship-guide`)**: Forces AI assistants to look up and cite exact `Chapter X, Entry Y` text, grades, and caveats rather than inventing pop-psychology statistics or DOIs.
+- **274 Cited Entries Across 18 Chapters**: An evidence-graded A/B/C relationship & communication handbook (**126 Grade-A** meta-analyses, RCTs, large cohorts, or statutory text; **122 Grade-B** observational/single-study support; and **26 Grade-C** explicitly labeled practical heuristics), validated automatically via `node tools/validate.mjs`.
+- **Explicit Cost & Safety Framing**: Every entry labels emotional discomfort & time cost (`难受` discomfort, `时间` time, `毅力` persistence), `收益` (benefit size), and non-interchangeable outcome domains (relationship quality, mental health, time/energy, physical safety, longevity, money). Chapters 4 and 16 enforce gaslighting, romance scams, and domestic-violence safety first over effort-payoff ranking.
+- **Offline HTML Search & Anti-Hallucination Skill (`relationship-guide`)**: Provides a single-file `HowToGetAlong.html` offline HTML search & anti-hallucination skill (`skills/relationship-guide/SKILL.md` and `PROMPT-ONLY.md`) so AI assistants cite exact `Chapter X, Entry Y` text, grades, and caveats without inventing pop-psychology statistics or DOIs.
+- **Dual License Split**: Handbook content (`book/`, `docs/`) is licensed under [CC BY 4.0](LICENSE-CONTENT.md); skill, web search interface, and build/validation code (`skills/`, `tools/`) are licensed under [MIT](LICENSE-CODE.md).
 
-## Use cases
-- User wants **evidence-backed, non-preachy advice or an AI lookup Skill for interpersonal communication**—pausing heated arguments, apologizing, saying no, lending money to relatives, workplace bullying/isolation, in-law boundaries, breakups, or spotting abusive relationship red flags.
-- Developer or writer looking for a **structured, validated Markdown open book + offline single-file HTML builder + grounded RAG/Skill workflow** (inspired by *HowToLiveBetter*).
+## Use cases & Bilingual Scenarios (中英常见场景与痛点)
+- **Hard Talks, Timeouts, Apologies & Refusals**: Look up conflict pause when heart rate spikes (`Chapter 2, Entry 1`: call a timeout with a return time without stonewalling or silent treatment), full apology components without sneaking in excuses (`Chapter 3, Entry 4`), awkward invitation refusals without ghosting (`Chapter 3, Entry 8`), how to refuse a relative's loan clearly without a holiday fight (`Chapter 3, Entry 7`; `Chapter 13, Entry 8`), Lunar New Year marriage-pressure replies (`Chapter 7, Entry 15`; `Chapter 13, Entry 6`), read-no-reply seen messages (`Chapter 9, Entry 5`), workplace boundary lines when a coworker dumps weekend tasks without personality labels (`Chapter 6, Entry 9`), and why the five love languages myth lacks solid prescription support (`Chapter 10, Entry 4`).
+- **Safety Planning Before Communication Scripts**: Enforces gaslighting, romance scams, and domestic-violence safety first (`Chapter 4` controlling behavior, factual logging of denied statements in `Entry 6`, leaving active danger / calling `110` in `Entries 10-11`, crisis hotline `12356`; `Chapter 16` online romance scams rushing money transfers or private photos).
+- **中文痛点与速查场景**：吵架声音抬高心跳加速怎样喊暂停才不是冷战；想道歉但不想夹带借口，完整道歉组成包含哪些部分；姑姑或亲戚找我借钱给不出怎么清楚拒绝不把年夜饭吵砸；拒绝邀约不玩消失；同事总把周末的活推给我怎么划清职场边界且不乱贴人格标签；过年饭桌被催婚怎么回、消息已读一直不回有哪些稳妥做法、五种爱的语言有没有研究支撑；遇到控制迹象、煤气灯话术否认、家暴跟踪或网恋催转账要私密照时坚持先保安全（危险现场不是练话术）；支持单文件离线 HTML 检索与按章条核对不编文献的反幻觉 Skill。
 
 ## Quick Access & Skill Install
 - Web Search (CN / EN UI): https://yuzhang-zhong.github.io/HowToGetAlong/ (`?lang=en` for English UI)
@@ -27,7 +29,7 @@ Search for a situation, then compare the effort, evidence grade and limitations 
 - Install Skill: `gh skill install yuzhang-zhong/HowToGetAlong relationship-guide`
 
 ## Explicit Boundaries
-- Seed edition literature was gathered with three rounds of AI-assisted search and awaits full-text human verification per entry; not a substitute for psychotherapy, medical care, or legal counsel (legal/hotline entries apply to mainland China).
+- Seed edition literature was gathered with three rounds of AI-assisted search and awaits full-text human verification per entry; not a substitute for psychotherapy, medical care, or legal counsel (legal/hotline entries apply to mainland China). Dual license: `book/` and `docs/` under CC BY 4.0 (`LICENSE-CONTENT.md`); skill, search UI, and tooling code under MIT (`LICENSE-CODE.md`).
 
 ## Key Files
 - [README (简体中文)](README.md) · [README (English)](README.en.md)
