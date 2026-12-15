@@ -1,18 +1,18 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>高性价比关系指南 · 在线检索</title>
-<meta id="metaDescription" name="description" content="按性价比排好的人际关系建议备选单：可按关键词、章节、证据等级、成本、收益、口径筛选。数据直接取自 book/ 目录。">
+<title>High-Value Relationship Guide · Search</title>
+<meta id="metaDescription" name="description" content="Search 274 Chinese relationship and communication entries by topic, chapter, evidence grade and effort.">
 <meta name="keywords" content="高性价比关系指南, HowToGetAlong, 人际关系, 沟通技巧, 吵架暂停, 道歉, 拒绝, 边界感, 职场关系, 反家暴, interpersonal relationships, communication handbook, conflict resolution, evidence-based, Agent Skill">
 <meta property="og:type" content="website">
-<meta property="og:title" content="高性价比关系指南 · High-Value Relationship Guide">
-<meta property="og:description" content="18章274条有A/B/C研究证据分级、标明难受与时间成本的人际关系、沟通与安全自保开源指南及在线检索。">
+<meta property="og:title" content="High-Value Relationship Guide · HowToGetAlong">
+<meta property="og:description" content="Explore 274 Chinese entries on relationships and communication by topic, evidence grade and effort.">
 <meta property="og:url" content="https://yuzhang-zhong.github.io/HowToGetAlong/">
 <link rel="canonical" href="https://yuzhang-zhong.github.io/HowToGetAlong/">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="高性价比关系指南 · High-Value Relationship Guide">
+<meta name="twitter:title" content="High-Value Relationship Guide · HowToGetAlong">
 <meta name="twitter:description" content="18章274条A/B/C循证分级、标明难受与时间成本的人际关系、沟通与安全自保开源指南及在线检索。">
 <script type="application/ld+json">
 {
@@ -83,6 +83,7 @@ main{padding-top:8px}
 footer{margin-top:40px;color:var(--sub);font-size:13px;border-top:1px solid var(--line);padding-top:14px}
 @media(max-width:600px){header h1{font-size:22px}.frow .lbl{width:100%}}
 </style>
+<meta property="og:image" content="https://yuzhang-zhong.github.io/HowToGetAlong/guide/assets/cover.webp">
 </head>
 <body>
 <div class="wrap">
@@ -91,8 +92,8 @@ footer{margin-top:40px;color:var(--sub);font-size:13px;border-top:1px solid var(
     <button type="button" id="langZh" aria-pressed="true">简体中文</button>
     <button type="button" id="langEn" aria-pressed="false">English</button>
   </div>
-  <h1 id="pageHeading">高性价比关系指南 · 在线检索</h1>
-  <p id="pageIntro">18 章 · 274 条 · 每条写明花掉什么、换回什么、证据有多硬。数据直接取自 book/ 目录，正文更新页面跟着变。</p>
+  <h1 id="pageHeading">High-Value Relationship Guide · Search</h1>
+  <p id="pageIntro">Search 274 Chinese entries in 18 chapters by evidence, topic and effort.</p>
   <div class="stats" id="stats"></div>
   <div class="language-note" id="languageNote" hidden></div>
   <div class="notice" id="notice"></div>
@@ -121,7 +122,7 @@ footer{margin-top:40px;color:var(--sub);font-size:13px;border-top:1px solid var(
 <div id="pop"></div>
 
 <footer>
-  <a href="guide/">如何查证一条建议</a> · <a href="guide/en/" lang="en">Trace a recommendation to its source</a><br>
+  <a href="guide/" lang="en">Trace a recommendation to its source</a> · <a href="guide/zh/" lang="zh-CN">如何查证一条建议</a><br>
   <span id="footerCitation">出处标注第几章第几条；查不到的如实说。</span><br>
   <span id="footerSiblingLabel">姊妹篇：</span><a href="https://github.com/eternity4719/HowToLiveBetter" target="_blank" rel="noopener" id="footerSibling">《高性价比人生指南》</a><span id="footerSiblingNote">（管个人的账，本书管关系的账）。</span>
   <span id="footerGlossaryLead">术语看不懂查</span><a href="docs/术语表.md" id="footerGlossary">术语表</a>。<span id="footerLicense">许可：正文 CC BY 4.0，代码 MIT。</span>
@@ -186,8 +187,9 @@ const UI = {
     stats:(n,c)=>`<span class="stat">Entries <b>${n}</b></span><span class="stat">A <b>${c.A}</b> · B <b>${c.B}</b> · C <b>${c.C}</b></span><span class="stat">Exceptional <b>${c['极高']}</b> · High <b>${c['高']}</b> · Moderate <b>${c['一般']}</b> · Safety <b>${c['安全优先']}</b></span><span class="stat">Legal information checked through <b>2026-10</b></span>`
   }
 };
-let currentLang = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'zh';
-try{if(currentLang!=='en'&&localStorage.getItem('relationship-guide-lang')==='en') currentLang='en';}catch{}
+const requestedLanguage = new URLSearchParams(location.search).get('lang');
+let currentLang = requestedLanguage === 'zh' ? 'zh' : 'en';
+try { if (!requestedLanguage && localStorage.getItem('relationship-guide-lang') === 'zh') currentLang='zh'; } catch {}
 
 /* ============================================================
  * 性价比档算法——权威实现。
@@ -304,7 +306,7 @@ function applyLanguage(lang){
   $('pageHeading').textContent=t.title;
   $('pageIntro').textContent=t.intro;
   $('languageNote').hidden=currentLang!=='en';
-  $('languageNote').innerHTML='English interface. Book entries remain in Simplified Chinese. <a href="https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/README.en.md">English overview</a> · <a href="https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/docs/translation-guide.md">translation guide</a>.';
+  $('languageNote').innerHTML='Book entries are in Simplified Chinese. <a href="guide/">Read the English case study</a>. <a href="https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/README.en.md">English overview</a> · <a href="https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/docs/translation-guide.md">translation guide</a>.';
   $('notice').innerHTML=t.offline;
   $('q').placeholder=t.q;
   $('labelChapter').textContent=t.chapter; $('labelEvidence').textContent=t.evidence;
@@ -323,7 +325,7 @@ function applyLanguage(lang){
   $('langZh').setAttribute('aria-pressed',currentLang==='zh'); $('langEn').setAttribute('aria-pressed',currentLang==='en');
   try{localStorage.setItem('relationship-guide-lang',currentLang);}catch{}
   $('langGroup').setAttribute('aria-label',currentLang==='en'?'Language':'语言');
-  try{const url=new URL(location.href);if(currentLang==='en')url.searchParams.set('lang','en');else url.searchParams.delete('lang');history.replaceState({},'',url);}catch{}
+  try{const url=new URL(location.href);url.searchParams.set('lang',currentLang);history.replaceState({},'',url);}catch{}
   refreshFilterRows(); updateStats(); render();
 }
 function selBind(id, key){

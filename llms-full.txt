@@ -39,8 +39,8 @@ English controls are available. The full entries are in Simplified Chinese, and 
 
 - [Read chapter 3 in Chinese](https://github.com/yuzhang-zhong/HowToGetAlong/blob/51c28cf36a7551dbb2d6fb3a10f7117e62a483bd/book/03-%E9%9A%BE%E8%AF%B4%E7%9A%84%E8%AF%9D%E6%80%8E%E4%B9%88%E5%BC%80%E5%8F%A3.md)
 - [Review the grading and entry format](https://github.com/yuzhang-zhong/HowToGetAlong/blob/51c28cf36a7551dbb2d6fb3a10f7117e62a483bd/docs/%E5%86%99%E4%BD%9C%E8%A7%84%E8%8C%83.md)
-- [English guide](https://yuzhang-zhong.github.io/HowToGetAlong/guide/en/)
-- [想查一句沟通建议的研究出处，从哪儿看起？](https://yuzhang-zhong.github.io/HowToGetAlong/guide/)
+- [English guide](https://yuzhang-zhong.github.io/HowToGetAlong/guide/)
+- [想查一句沟通建议的研究出处，从哪儿看起？](https://yuzhang-zhong.github.io/HowToGetAlong/guide/zh/)
 
 ## Full Technical Dossier & Related Projects
 - [Full Machine-Readable Context (`llms-full.txt`)](llms-full.txt)
