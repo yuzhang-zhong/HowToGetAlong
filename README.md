@@ -15,7 +15,7 @@
   <a href="#贡献与翻译">参与完善</a>
 </p>
 
-吵架快失控、不知道怎么拒绝、朋友借钱不好开口、过年被催婚，或者隐约觉得这段关系不对劲时，可以按眼下的处境直接翻到一条具体做法，不必从头通读。全书共 **18 章、274 条建议**，每条都如实写清做这件事有多难受、要花多少时间、需要多少毅力、能换来什么，以及背后的研究依据和边界，方便你自己权衡。本书只提供可核对的参考，不替你决定该分还是该留，也不给任何人贴诊断标签。
+这是一本按 A/B/C 研究证据分级编写的人际关系与沟通实用手册（指南），支持网页筛选与单文件离线检索。遇到吵架暂停、道歉拒绝、亲戚借钱、职场边界、过年被催婚，或者需要识别危险关系与反家暴自保时，可以按眼下的处境直接翻到一条具体做法，不必从头通读。全书共 **18 章、274 条建议**，每条都如实写清做这件事有多难受、要花多少时间、需要多少毅力、能换来什么，以及背后的研究依据和边界，方便你自己权衡。本书只提供可核对的参考，不替你决定该分还是该留，也不给任何人贴诊断标签。
 
 种子版已完成三轮 AI 辅助文献检索，尚未逐篇做人工全文复核；正式引用前请先看[证据与核实](#证据与核实)。
 
@@ -54,9 +54,9 @@
 | 主题与关键词 | 章节 |
 | --- | --- |
 | 日常亲近：拥抱、感谢、一起笑、夸人 | [1. 别让关系慢慢变淡](book/01-别让关系慢慢变淡.md) |
-| 争吵失控、暂停时机与有害吵法 | [2. 吵架别吵出事](book/02-吵架别吵出事.md) |
-| 道歉、拒绝、求助、提意见、伴侣谈钱 | [3. 难说的话怎么开口](book/03-难说的话怎么开口.md) |
-| 危险信号、家暴报警与安全计划 | [4. 别陷进危险关系](book/04-别陷进危险关系.md) |
+| 争吵失控、吵架暂停与有害吵法 | [2. 吵架别吵出事](book/02-吵架别吵出事.md) |
+| 道歉拒绝、求助、提意见、伴侣谈钱 | [3. 难说的话怎么开口](book/03-难说的话怎么开口.md) |
+| 危险信号、反家暴报警与安全计划 | [4. 别陷进危险关系](book/04-别陷进危险关系.md) |
 | 孤独、交朋友、搬家后重建社交 | [5. 孤独与交新朋友](book/05-孤独与交新朋友.md) |
 | 职场孤立、上下级与同事冲突、性骚扰、996、辞退维权 | [6. 职场关系](book/06-职场关系.md) |
 | 与父母联系、婆媳、赡养、手足、老人防虐 | [7. 亲情与代际](book/07-亲情与代际.md) |
@@ -96,7 +96,7 @@
 | 方式 | 怎么用 |
 | --- | --- |
 | 在线使用，无需安装 | [打开检索页](https://yuzhang-zhong.github.io/HowToGetAlong/)。切换到 English 后界面控件与章名会变为英文，条目正文和出处保持简体中文。 |
-| 离线阅读，单文件携带 | 从 [GitHub Releases](https://github.com/yuzhang-zhong/HowToGetAlong/releases/tag/guide-latest) 下载 `HowToGetAlong.html`，双击即开，全书与检索页打包在一起，也方便直接转发。离线版随正文更新自动构建。 |
+| 离线检索，单文件携带 | 从 [GitHub Releases](https://github.com/yuzhang-zhong/HowToGetAlong/releases/tag/guide-latest) 下载 `HowToGetAlong.html`，双击即开，整本手册与离线检索页打包在一起，也方便直接转发。离线版随正文更新自动构建。 |
 | 本地运行或自行构建 | 见下方[自己跑一份](#自己跑一份)。 |
 
 直接双击仓库根目录的 `index.html` 会因浏览器本地文件策略读不到章节数据；不想启本地服务的话，直接下载单文件离线版即可。
@@ -177,6 +177,27 @@ Windows 换行提示：校验脚本要求章节文件保持 LF 换行，如果 G
 - skill、检索页和构建代码：[MIT](LICENSE-CODE.md)。
 
 转载或改编正文时，请署名「高性价比关系指南」、附上仓库和许可链接并说明是否改动；涉及法律、政策与统计数字建议注明版本日期。具体条款以许可文件和官方原文为准。
+
+<details>
+<summary>English overview & common scenarios</summary>
+
+### Evidence-Graded Relationship & Communication Handbook (A/B/C)
+
+**High-Value Relationship Guide** (`HowToGetAlong`) is an open, evidence-graded interpersonal relationship and communication handbook containing **18 chapters and 274 recommendations** graded **A/B/C** by primary studies, statutory texts, and explicit discomfort, time, and persistence costs.
+
+- **Practical scenarios & safety-first chapters**: Covers everyday closeness, a conflict pause rule for escalating arguments, how to make an effective apology, saying no, workplace and family boundaries, money talks, online scam protection, and a safety-first domestic-violence guide (Chapter 4 prioritizes immediate safety actions and crisis resources rather than effort-payoff tiers).
+- **Web search & single-file offline HTML**: Filter entries by keyword, chapter, A/B/C evidence grade, and effort cost in the [English search interface](https://yuzhang-zhong.github.io/HowToGetAlong/?lang=en) or download the standalone `HowToGetAlong.html` offline bundle from [GitHub Releases](https://github.com/yuzhang-zhong/HowToGetAlong/releases/tag/guide-latest).
+- **Grounded `relationship-guide` Agent Skill**: Includes [`skills/relationship-guide`](skills/relationship-guide/) as an anti-hallucination handbook skill for Claude Code, Codex, Cursor, and GitHub Copilot that looks up exact chapter and entry numbers, keeps caveats attached, and refuses to fabricate statistics or DOIs.
+- **Dual license**: Handbook text and documentation (`book/` and `docs/`) are licensed under [CC BY 4.0](LICENSE-CONTENT.md); the `relationship-guide` skill, search interface, and build scripts are licensed under [MIT](LICENSE-CODE.md).
+
+```bash
+gh skill install yuzhang-zhong/HowToGetAlong relationship-guide
+npx skills add https://github.com/yuzhang-zhong/HowToGetAlong --skill relationship-guide
+```
+
+Read the full English overview in [README.en.md](README.en.md) and the interactive case study at [yuzhang-zhong.github.io/HowToGetAlong/guide](https://yuzhang-zhong.github.io/HowToGetAlong/guide/).
+
+</details>
 
 ## 相关项目
 
