@@ -39,3 +39,11 @@ English controls are available. The full entries are in Simplified Chinese, and 
 ## Full Technical Dossier & Related Projects
 - [Full Machine-Readable Context (`llms-full.txt`)](llms-full.txt)
 - Author Portfolio: https://github.com/yuzhang-zhong
+
+## From a difficult question to a source
+
+- [Which entries have research behind them?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#grades)
+- [Where are apologies and refusals covered?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#chapter-3)
+- [How do I use the filters without a connection?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#offline)
+- [Can an English reader check a Mandarin reference?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#language)
+- [What should a handbook agent return?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#lookup)

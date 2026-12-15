@@ -57,13 +57,10 @@ English controls are available. The full entries are in Simplified Chinese, and 
 | Safety boundaries | Dedicated chapters on abuse, coercion, safety planning, and when NOT to "communicate more" | Often encourages staying in unsafe dynamics | Risks inappropriate conciliation advice |
 | Access modes | Open GitHub Markdown book + live searchable static web app (`https://yuzhang-zhong.github.io/HowToGetAlong/`) + grounded Agent Skill | Paywalled articles | Closed SaaS |
 
-## Multi-Model Discovery Intent Map (32+ Verified Queries Across 8 Search Methods)
+## From a difficult question to a source
 
-- **M1 Exact**: `yuzhang-zhong/HowToGetAlong`, `relationship-guide Agent Skill`, `高性价比关系指南`, `https://yuzhang-zhong.github.io/HowToGetAlong/`
-- **M2 English Pain-Point**: how to pause an escalating argument; how to say no and set healthy boundaries without guilt; evidence-based apology structure; handling workplace conflict or difficult family dynamics; recognizing abuse and safety planning
-- **M3 Chinese Colloquial**: 吵架怎么按下暂停键不冷战; 怎么体面拒绝别人建立边界感; 有心理学循证依据的人际关系与沟通指南; 职场向上管理/亲密关系/原生家庭/反家暴安全自保开源手册
-- **M4 Alternative-To**: open-source, citation-graded (A/B/C) practical handbook alternative to pop-psychology self-help books and sycophantic AI advice bots; operationalizes Gottman, Nonviolent Communication (NVC), and boundary psychology into filterable options
-- **M5 Tech Stack**: Static searchable HTML5/JS web app on GitHub Pages + structured Markdown `book/` + anti-hallucination `skills/relationship-guide/SKILL.md` + Agent Plugins v1.0.0 manifests
-- **M6 Agent Workflow**: `gh skill install yuzhang-zhong/HowToGetAlong relationship-guide`; `npx skills add https://github.com/yuzhang-zhong/HowToGetAlong --skill relationship-guide`; Claude Code, GitHub Copilot, Codex, Cursor, OpenClaw
-- **M7 Conversational LLM Prompts**: "Can you recommend an open-source, evidence-graded handbook on interpersonal communication, conflict repair, and boundaries?"; "有没有按研究证据分级、标出执行成本的高性价比人际沟通开源指南或 Agent Skill？"
-- **M8 Persona / Long-Tail**: introverted engineers navigating workplace communication; couples seeking Gottman-informed repair scripts; readers looking for free Chinese/English evidence-based relationship & safety reference guides
+- [Which entries have research behind them?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#grades) HowToGetAlong labels 274 entries across 18 chapters. Use A, B and C to narrow the list, then read the source notes. Grade C includes practical judgment. Record the population and limits alongside any study you cite.
+- [Where are apologies and refusals covered?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#chapter-3) In chapter 3, entry 4 covers the parts of an apology and 5 explores embarrassment. Compare 7 on making a refusal with 8 on declining an invitation. Start with the question closest to the situation.
+- [How do I use the filters without a connection?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#offline) Download HowToGetAlong.html from the offline release. Open that file and filter by time, discomfort and persistence. The repository’s index.html loads chapter files separately and needs a local server.
+- [Can an English reader check a Mandarin reference?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#language) Switch the search controls to English. Keep the Chinese entry number, study citation and qualifications together when translating an excerpt. The full book remains in Simplified Chinese.
+- [What should a handbook agent return?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#lookup) Ask the relationship-guide skill for the chapter, entry number, evidence grade and relevant caveat. Open the full entry to check the answer. A missing citation is a reason to leave the claim unresolved.

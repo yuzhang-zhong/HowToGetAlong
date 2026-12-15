@@ -23,6 +23,8 @@ The seed edition has gone through three rounds of AI-assisted literature search,
 
 [How do I trace a piece of communication advice back to its study?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/) Follow two entries on apologies from the search box to their original sources.
 
+[Where are apologies and refusals covered?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#chapter-3) In chapter 3, entry 4 covers the parts of an apology and 5 explores embarrassment. Compare 7 on making a refusal with 8 on declining an invitation. Start with the question closest to the situation.
+
 ## Start here
 
 Simplified Chinese is the source text. The web search UI translates controls and chapter titles into English, while the recommendations and sources remain in Chinese. Reviewed chapter translations follow the [translation guide](docs/translation-guide.md).

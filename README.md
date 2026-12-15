@@ -23,6 +23,8 @@
 
 [想查一句沟通建议的研究出处，从哪儿看起？](https://yuzhang-zhong.github.io/HowToGetAlong/guide/zh/) 从「道歉」的两条检索结果，往回查到各自的来源与适用范围。
 
+[道歉和拒绝分别查哪一条？](https://yuzhang-zhong.github.io/HowToGetAlong/guide/zh/#chapter-3) 第 3 章第 4 条讲道歉的组成，第 5 条讲尴尬。拒绝可对照第 7 条的表达方式和第 8 条的拒绝邀约。先找最接近当前问题的一条。
+
 ## 从这里开始
 
 | 你的目的 | 推荐读法 |
