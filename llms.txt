@@ -42,11 +42,11 @@ English controls are available. The full entries are in Simplified Chinese, and 
 
 ## From a difficult question to a source
 
-- [Which entries have research behind them?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#grades)
-- [Where are apologies and refusals covered?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#chapter-3)
-- [How do I use the filters without a connection?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#offline)
-- [Can an English reader check a Mandarin reference?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#language)
-- [What should a handbook agent return?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#lookup)
+- [How can I tell which entries cite studies?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#grades)
+- [Where should I start if I know what to say but feel embarrassed?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#chapter-3)
+- [Can I filter advice by how hard it feels to speak up?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#offline)
+- [How do I build a Mandarin refusal workshop reading list?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#language)
+- [Does a high evidence grade mean the advice applies to me?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#lookup)
 
 ## Interactive example
 
