@@ -1,7 +1,16 @@
 # 高性价比关系指南 · High-Value Relationship Guide (yuzhang-zhong/HowToGetAlong)
 
-> Open evidence-graded handbook (**18 chapters, 274 practical recommendations**), zero-install web search app (`https://yuzhang-zhong.github.io/HowToGetAlong/`), single-file offline HTML release, and anti-hallucination Agent Skill (`skills/relationship-guide/SKILL.md`) for everyday interpersonal relationships, hard conversations, conflict pause rules, boundaries, workplace issues, and domestic-violence/online safety.
+> Search 274 Chinese relationship recommendations across 18 chapters. Compare effort and research evidence, or download the free single-file offline handbook.
 > 18 章 274 条标明心理难受成本、时间成本、毅力成本与 A/B/C 研究证据等级的人际相处与沟通开源实用指南（含在线检索、单文件离线 HTML 版与照书核对出处的反幻觉 AI Skill）。
+
+## Getting started
+
+- [Read the handbook without a connection](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#start)
+- [Get the offline edition](https://github.com/yuzhang-zhong/HowToGetAlong/releases/tag/guide-latest)
+
+Download HowToGetAlong.html from the offline release. Save it and open it in a browser. The file includes the chapters and the search interface.
+
+Search for a situation, then compare the effort, evidence grade and limitations of two suggestions. The book is in Chinese. The online search controls are also available in English.
 
 ## Key Facts & Verifiable Scope
 - **274 Cited Entries Across 18 Chapters**: **126 Grade-A** (meta-analyses, RCTs, large cohorts, or statutory text), **122 Grade-B** (observational/single-study support), and **26 Grade-C** (explicitly labeled practical heuristics), validated automatically via `node tools/validate.mjs`.

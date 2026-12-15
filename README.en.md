@@ -21,7 +21,7 @@ The seed edition has gone through three rounds of AI-assisted literature search,
 
 > **Safety before communication techniques:** Active violence, threats, suicide risk, or abuse of a minor are safety emergencies, not communication drills. Go straight to [chapter 4](book/04-别陷进危险关系.md) for warning signs and safety planning, and see [chapter 16](book/16-别在网上把自己交出去.md) for stalking, online scams, and intimate-image risks. This handbook does not replace counseling, psychiatric care, or legal counsel. Legal and public-service entries target mainland China; always confirm dates and official channels.
 
-[How do I trace a piece of communication advice back to its study?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/) Follow two entries on apologies from the search box to their original sources.
+[Check the sources behind an apology](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#exhibit) · [Read offline](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#start)
 
 [Where are apologies and refusals covered?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#chapter-3) In chapter 3, entry 4 covers the parts of an apology and 5 explores embarrassment. Compare 7 on making a refusal with 8 on declining an invitation. Start with the question closest to the situation.
 
