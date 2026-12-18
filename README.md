@@ -179,7 +179,7 @@ When sharing or adapting book content, credit "高性价比关系指南" (High-V
 ## FAQ
 
 **How do I pause an argument without it turning into the silent treatment?**
-See [chapter 2, item 1](book/02-吵架别吵出事.md): call a pause and agree when you will come back to the conversation. Its B grade does not mean the 30-minute break was proven in a trial; the entry separates physiological-arousal research from experience-based cooldown timings.
+See [chapter 2, item 1](book/02-吵架别吵出事.md): call a pause and agree when you will come back to the conversation. The entry is graded B: studies link getting physically worked up during a fight with unhappier marriages, but the pause itself and the half-hour length come from clinical experience, not tested trials.
 
 **What should an apology include, and where are refusals covered?**
 In [chapter 3](book/03-难说的话怎么开口.md), item 4 covers the parts of an apology and item 5 covers not skipping an apology out of embarrassment. Item 7 covers how to say no, and item 8 covers declining an invitation.
