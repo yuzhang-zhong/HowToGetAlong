@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // 条目格式校验：编号连续、字段齐全、标签合法、交叉引用可解析、
-// README/index.html 的计数与实际一致、SKILL 双副本同步。
+// README.md / README.zh-CN.md / index.html 的计数与实际一致、SKILL 双副本同步。
 // 用法：node tools/validate.mjs   （在仓库根目录运行）
 import { readFileSync, existsSync } from 'node:fs';
 import { CHAPTERS, FIELDS, TAG_KEYS } from './manifest.mjs';
@@ -86,14 +86,33 @@ console.log('== 计数一致性 ==');
 const grade = { A: 0, B: 0, C: 0 };
 entries.forEach(e => grade[e.fields['证据等级']]++);
 const total = entries.length;
-const readme = readFileSync('README.md', 'utf8');
-const rm = readme.match(/(\d+)\s*条中\s*A\s*级\s*(\d+)\s*条、\s*B\s*级\s*(\d+)\s*条、\s*C\s*级\s*(\d+)\s*条/);
-if (!rm) err('README 未找到 A/B/C 计数行');
-else {
-  if (+rm[1] !== total) err(`README 总条数 ${rm[1]} ≠ 实际 ${total}`);
-  if (+rm[2] !== grade.A || +rm[3] !== grade.B || +rm[4] !== grade.C)
-    err(`README 等级计数 A${rm[2]}/B${rm[3]}/C${rm[4]} ≠ 实际 A${grade.A}/B${grade.B}/C${grade.C}`);
-  if (+rm[1] === total) ok(`README 计数一致：${total} 条，A${grade.A}/B${grade.B}/C${grade.C}`);
+// 英文 README.md 与中文 README.zh-CN.md 各写一份计数和章节目录，两边都要和正文一致。
+const READMES = [
+  { file: 'README.zh-CN.md', count(t) {
+    const m = t.match(/(\d+)\s*条中\s*A\s*级\s*(\d+)\s*条、\s*B\s*级\s*(\d+)\s*条、\s*C\s*级\s*(\d+)\s*条/);
+    return m && { total: +m[1], A: +m[2], B: +m[3], C: +m[4] };
+  } },
+  { file: 'README.md', count(t) {
+    const n = t.match(/(\d+)\s*chapters and\s*(\d+)\s*entries/);
+    const g = t.match(/A:\s*(\d+),\s*B:\s*(\d+),\s*and\s*C:\s*(\d+)/);
+    return n && g && { chapters: +n[1], total: +n[2], A: +g[1], B: +g[2], C: +g[3] };
+  } },
+];
+for (const r of READMES) {
+  if (!existsSync(r.file)) { err(`缺 ${r.file}`); continue; }
+  const text = readFileSync(r.file, 'utf8');
+  const c = r.count(text);
+  if (!c) err(`${r.file} 未找到 A/B/C 计数行`);
+  else {
+    let good = true;
+    if (c.chapters !== undefined && c.chapters !== CHAPTERS.length) { good = false; err(`${r.file} 章数 ${c.chapters} ≠ 实际 ${CHAPTERS.length}`); }
+    if (c.total !== total) { good = false; err(`${r.file} 总条数 ${c.total} ≠ 实际 ${total}`); }
+    if (c.A !== grade.A || c.B !== grade.B || c.C !== grade.C) {
+      good = false; err(`${r.file} 等级计数 A${c.A}/B${c.B}/C${c.C} ≠ 实际 A${grade.A}/B${grade.B}/C${grade.C}`);
+    }
+    if (good) ok(`${r.file} 计数一致：${total} 条，A${grade.A}/B${grade.B}/C${grade.C}`);
+  }
+  if (!CHAPTERS.every(ch => text.includes(ch.file))) err(`${r.file} 目录表与 manifest 不一致`);
 }
 const index = readFileSync('index.html', 'utf8');
 const ih = index.match(/(\d+)\s*章\s*·\s*(\d+)\s*条/);
@@ -101,8 +120,6 @@ if (!ih || +ih[1] !== CHAPTERS.length || +ih[2] !== total)
   err(`index.html 头部计数「${ih ? ih[0] : '未找到'}」≠ ${CHAPTERS.length} 章 ${total} 条`);
 else ok(`index.html 计数一致：${CHAPTERS.length} 章 · ${total} 条`);
 for (const c of CHAPTERS) if (!index.includes(c.file)) err(`index.html 章节清单缺 ${c.file}`);
-const rmChap = CHAPTERS.every(c => readme.includes(c.file));
-if (!rmChap) err('README 目录表与 manifest 不一致');
 
 console.log('== 副本同步 ==');
 const s1 = readFileSync('skills/relationship-guide/SKILL.md', 'utf8');
