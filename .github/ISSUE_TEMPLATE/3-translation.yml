@@ -16,7 +16,7 @@ body:
     id: file_item
     attributes:
       label: 章节、文件或条目
-      placeholder: 第 2 章第 4 条 / README.en.md
+      placeholder: 第 2 章第 4 条 / README.md
     validations:
       required: true
   - type: textarea

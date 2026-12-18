@@ -27,7 +27,7 @@ Repository: https://github.com/yuzhang-zhong/HowToGetAlong
 - Seed edition literature was gathered with three rounds of AI-assisted search and awaits full-text human verification per entry; not a substitute for psychotherapy, medical care, or legal counsel (legal/hotline entries apply to mainland China).
 
 ## Key Files
-- [README (简体中文)](README.md) · [README (English)](README.en.md)
+- [README (English)](README.md) · [README (简体中文)](README.zh-CN.md)
 - [Agent Skill Entry](skills/relationship-guide/SKILL.md) · [Prompt-Only Core Pack](skills/relationship-guide/PROMPT-ONLY.md)
 - [Writing & Evidence Standard](docs/写作规范.md) · [Validator](tools/validate.mjs)
 
