@@ -45,6 +45,6 @@ curl -fsSL -o ~/.agents/skills/relationship-guide/SKILL.md "https://raw.githubus
 
 ## 改动须知
 
-规则改 `skills/relationship-guide/SKILL.md`（正本），`.claude/skills/` 下是副本，**两边要同步**（用符号链接可免同步，但 Windows 克隆需开发者模式）。SKILL.md 里不留会跟着正文漂的清单：章的清单去读根 README 的「这本书想回答的问题」表，条目格式去读 `docs/写作规范.md`。增删章、改分级规则都不用动 skill。
+规则改 `skills/relationship-guide/SKILL.md`（正本），`.claude/skills/` 下是副本，**两边要同步**（用符号链接可免同步，但 Windows 克隆需开发者模式）。SKILL.md 里不留会跟着正文漂的清单：章的清单去读根目录 README.zh-CN.md 的「按问题找章节」表，条目格式去读 `docs/写作规范.md`。增删章、改分级规则都不用动 skill。
 
 `PROMPT-ONLY.md` 由 `node tools/build-prompt-only.mjs` 从正文生成。修改精选条目清单时改脚本里的 `CORE`，安全章自动整章收录；不要手改生成文件。

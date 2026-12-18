@@ -89,8 +89,10 @@ const total = entries.length;
 // 英文 README.md 与中文 README.zh-CN.md 各写一份计数和章节目录，两边都要和正文一致。
 const READMES = [
   { file: 'README.zh-CN.md', count(t) {
+    const n = t.match(/全书共\s*\**\s*(\d+)\s*章、\s*(\d+)\s*条/);
     const m = t.match(/(\d+)\s*条中\s*A\s*级\s*(\d+)\s*条、\s*B\s*级\s*(\d+)\s*条、\s*C\s*级\s*(\d+)\s*条/);
-    return m && { total: +m[1], A: +m[2], B: +m[3], C: +m[4] };
+    if (n && m && +n[2] !== +m[1]) err(`README.zh-CN.md 概述写 ${n[2]} 条，证据段写 ${m[1]} 条`);
+    return n && m && { chapters: +n[1], total: +m[1], A: +m[2], B: +m[3], C: +m[4] };
   } },
   { file: 'README.md', count(t) {
     const n = t.match(/(\d+)\s*chapters and\s*(\d+)\s*entries/);
