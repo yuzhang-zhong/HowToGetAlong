@@ -15,8 +15,8 @@
   <a href="#contribute-and-translate">Contribute</a>
 </p>
 
-<p align="center"><img src="assets/good-news-strip.webp" width="100%" alt="Four-panel comic: a robot reads good news on its phone, a friend asks about it, they talk it over and laugh together"></p>
-<p align="center"><sub>A friend has good news. Put the phone down, ask a second question, be glad with them. <a href="book/01-别让关系慢慢变淡.md">Chapter 1, item 4</a>, evidence grade B.</sub></p>
+<p align="center"><a href="assets/four-panel-friendship.png"><img src="assets/four-panel-friendship.webp" width="480" alt="Two friendly robots share and celebrate good news in a four-panel comic"></a></p>
+<p align="center"><sub>An everyday example: responding actively to a friend's good news. See <a href="book/01-别让关系慢慢变淡.md">chapter 1, item 4</a>.</sub></p>
 
 Whether you are trying to pause a spiraling argument, turn down a favor, talk about money with a partner, set boundaries at work, or work out whether a relationship is unsafe, you can jump straight to the entry that fits your situation. Across **18 chapters and 274 entries** (written in Simplified Chinese), every recommendation states honestly how uncomfortable it feels, how much time and persistence it takes, what it helps with, and how solid the evidence is. The book gives you verifiable notes so you can weigh the tradeoffs yourself, without diagnosing anyone or telling you whether to stay or leave.
 
