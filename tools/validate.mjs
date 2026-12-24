@@ -4,6 +4,7 @@
 // 用法：node tools/validate.mjs   （在仓库根目录运行）
 import { readFileSync, existsSync } from 'node:fs';
 import { CHAPTERS, FIELDS, TAG_KEYS } from './manifest.mjs';
+import { checkLlms } from './build_llms.mjs';
 
 const errors = [];
 const warns = [];
@@ -116,6 +117,11 @@ for (const r of READMES) {
   }
   if (!CHAPTERS.every(ch => text.includes(ch.file))) err(`${r.file} 目录表与 manifest 不一致`);
 }
+// llms.txt 手写计数要和正文一致；llms-full.txt 由它和 README.md 生成。
+const llms = readFileSync('llms.txt', 'utf8');
+const expected = [`${total} suggestions in ${CHAPTERS.length} chapters`, `A ${grade.A}, B ${grade.B}, C ${grade.C}`, `${CHAPTERS.length} 章 ${total} 条`];
+for (const phrase of expected) if (!llms.includes(phrase)) err(`llms.txt 缺少「${phrase}」`);
+for (const problem of checkLlms()) err(problem);
 const index = readFileSync('index.html', 'utf8');
 const ih = index.match(/(\d+)\s*章\s*·\s*(\d+)\s*条/);
 if (!ih || +ih[1] !== CHAPTERS.length || +ih[2] !== total)

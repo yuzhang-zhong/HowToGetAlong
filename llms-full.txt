@@ -1,71 +1,119 @@
-# HowToGetAlong — Full Machine-Readable Technical Dossier (llms-full.txt)
+# High-Value Relationship Guide (高性价比关系指南)
 
-Repository: https://github.com/yuzhang-zhong/HowToGetAlong
+> A free Chinese handbook of 274 suggestions in 18 chapters for hard conversations, conflict, boundaries, family, work, dating and online safety. Each entry states its cost, its benefit, its source and an evidence grade (A 126, B 122, C 26). Entries are in Simplified Chinese; the web search controls and chapter titles are also in English.
+> 18 章 274 条人际沟通建议，每条写明要付出什么、有什么收益、依据来自哪里、证据有多硬。
 
----
+Limits: the literature was gathered with AI-assisted searches and human full-text checking is still under way. It does not replace counseling, medical care or legal advice. Legal and hotline entries apply to mainland China.
 
-# 高性价比关系指南 · High-Value Relationship Guide (yuzhang-zhong/HowToGetAlong)
+## Start here
 
-> Open evidence-graded handbook (**18 chapters, 274 practical recommendations**), zero-install web search app (`https://yuzhang-zhong.github.io/HowToGetAlong/`), single-file offline HTML release, and anti-hallucination Agent Skill (`skills/relationship-guide/SKILL.md`) for everyday interpersonal relationships, hard conversations, conflict pause rules, boundaries, workplace issues, and domestic-violence/online safety.
-> 18 章 274 条标明心理难受成本、时间成本、毅力成本与 A/B/C 研究证据等级的人际相处与沟通开源实用指南（含在线检索、单文件离线 HTML 版与照书核对出处的反幻觉 AI Skill）。
+Simplified Chinese is the source text. The web search UI translates controls and chapter titles into English, while the recommendations and sources remain in Chinese. Reviewed chapter translations follow the [translation guide](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/docs/translation-guide.md).
 
-## Key Facts & Verifiable Scope
-- **274 Cited Entries Across 18 Chapters**: **126 Grade-A** (meta-analyses, RCTs, large cohorts, or statutory text), **122 Grade-B** (observational/single-study support), and **26 Grade-C** (explicitly labeled practical heuristics), validated automatically via `node tools/validate.mjs`.
-- **Explicit Cost & Safety Framing**: Every entry labels `难受` (discomfort), `时间` (time), `毅力` (persistence), `收益` (benefit size), and non-interchangeable outcome domains (relationship quality, mental health, time/energy, physical safety, longevity, money). Chapters 4 (domestic violence / stalking / crisis) and 16 (online romance scams / intimate-image threats) override cost-benefit ranking with safety-first action steps.
-- **Anti-Hallucination Agent Skill (`relationship-guide`)**: Forces AI assistants to look up and cite exact `Chapter X, Entry Y` text, grades, and caveats rather than inventing pop-psychology statistics or DOIs.
+| What you need | Suggested route |
+| --- | --- |
+| Help with a specific situation | [Search the guide](https://yuzhang-zhong.github.io/HowToGetAlong/?lang=en) or pick a chapter below. Common English keywords like "apology", "boundaries", and "loneliness" map onto the Chinese entries. |
+| Everyday communication habits | [1. Keep relationships close](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/01-别让关系慢慢变淡.md) → [3. Hard conversations](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/03-难说的话怎么开口.md) → [10. Check popular claims](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/10-反面清单.md). |
+| Concerns about control, violence, or online abuse | Start with [4. Unsafe relationships](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/04-别陷进危险关系.md) and [16. Protect yourself online](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/16-别在网上把自己交出去.md) instead of sorting tips by effort or payoff. |
+| Sources to verify or ways to contribute | Read [evidence and verification](https://github.com/yuzhang-zhong/HowToGetAlong#evidence-and-verification), then the [writing guide](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/docs/写作规范.md) and [contribution steps](https://github.com/yuzhang-zhong/HowToGetAlong#contribute-and-translate). |
 
-## Use cases
-- User wants **evidence-backed, non-preachy advice or an AI lookup Skill for interpersonal communication**—pausing heated arguments, apologizing, saying no, lending money to relatives, workplace bullying/isolation, in-law boundaries, breakups, or spotting abusive relationship red flags.
-- Developer or writer looking for a **structured, validated Markdown open book + offline single-file HTML builder + grounded RAG/Skill workflow** (inspired by *HowToLiveBetter*).
+**Always read the remarks before acting on an entry.** That is where study samples, counter-evidence, exceptions, and generalizability limits live. Check unfamiliar terms in the [glossary](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/docs/术语表.md), and open the linked paper whenever you want to verify a claim directly.
 
-## Quick Access & Skill Install
-- Web Search (CN / EN UI): https://yuzhang-zhong.github.io/HowToGetAlong/ (`?lang=en` for English UI)
-- Offline Single-File HTML: https://github.com/yuzhang-zhong/HowToGetAlong/releases/tag/guide-latest
-- Install Skill: `gh skill install yuzhang-zhong/HowToGetAlong relationship-guide`
+## Browse the book
 
-## Explicit Boundaries
-- Seed edition literature was gathered with three rounds of AI-assisted search and awaits full-text human verification per entry; not a substitute for psychotherapy, medical care, or legal counsel (legal/hotline entries apply to mainland China).
+| Chapter | Topic |
+| --- | --- |
+| [1. Keep relationships close](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/01-别让关系慢慢变淡.md) | Everyday actions that help relationships last |
+| [2. Argue without causing harm](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/02-吵架别吵出事.md) | Pausing and repairing conflict |
+| [3. How to start hard conversations](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/03-难说的话怎么开口.md) | Apologies, refusals, requests, feedback, and money |
+| [4. Recognize unsafe relationships](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/04-别陷进危险关系.md) | Warning signs, domestic violence, and safety planning |
+| [5. Loneliness and making friends](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/05-孤独与交新朋友.md) | Building social ties and starting over after a move |
+| [6. Workplace relationships](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/06-职场关系.md) | Isolation, conflict, harassment, and workers' rights |
+| [7. Family and generations](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/07-亲情与代际.md) | Parents, siblings, caregiving, and older relatives |
+| [8. Dating and breakups](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/08-恋爱与分手.md) | Choosing partners, dating, and separation |
+| [9. Relationships on screens](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/09-屏幕上的关系.md) | Messaging, social media, and online communication |
+| [10. Popular claims without good evidence](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/10-反面清单.md) | Relationship advice claims checked against research |
+| [11. After a relationship ends](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/11-关系结束之后.md) | Grief, divorce, and comforting someone |
+| [12. Sex and intimacy](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/12-性与亲密.md) | Talking about sex, health, and intimacy |
+| [13. In-laws and extended family](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/13-姻亲与大家庭.md) | Boundaries, shared holidays, and family money |
+| [14. Gifts, favors, and reciprocity](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/14-人情往来的账.md) | Gift giving, favors, and returning help |
+| [15. Relationships while parenting](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/15-育儿中的关系.md) | Discipline, praise, and helping children |
+| [16. Protect yourself online](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/16-别在网上把自己交出去.md) | Dating scams, intimate images, and tracking software |
+| [17. Building and repairing a marriage](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/17-婚姻的经营与修复.md) | Household labor, money, counseling, and infidelity |
+| [18. Psychological challenges in relationships](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/18-关系里的心理困境.md) | Attachment, rejection sensitivity, and finding support |
 
-## Key Files
-- [README (English)](README.md) · [README (简体中文)](README.zh-CN.md)
-- [Agent Skill Entry](skills/relationship-guide/SKILL.md) · [Prompt-Only Core Pack](skills/relationship-guide/PROMPT-ONLY.md)
-- [Writing & Evidence Standard](docs/写作规范.md) · [Validator](tools/validate.mjs)
+## Inside a recommendation
 
-## How do I trace a piece of communication advice back to its study?
+Every entry has a numbered action, effort tags, and six fields:
 
-Search for “apology” or 道歉. Chapter 3, entry 4 covers what an apology includes. Entry 5 looks at hesitation caused by embarrassment. Open each entry’s sources and notes before quoting it. These adjacent entries ask different questions.
+| Field | What to look for |
+| --- | --- |
+| `成本` · Cost | Discomfort, time, persistence, and practical tradeoffs |
+| `说人话` · In plain language | What the tip means in everyday terms |
+| `收益` · Benefit | Reported findings, figures where available, and measured outcome |
+| `证据等级` · Evidence grade | A, B, or C under the handbook's grading rules |
+| `来源` · Source | Primary paper, statute/official document, or stated experience |
+| `备注` · Remarks | Scope, uncertainty, counter-evidence, and exceptions |
 
-English controls are available. The full entries are in Simplified Chinese, and human review of the underlying literature is still incomplete.
+For instance, [chapter 2, item 1](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/02-吵架别吵出事.md) recommends pausing an escalating argument and agreeing when to resume. Its B grade does not mean a 30-minute break was proven in a trial; the full entry separates physiological-arousal research from experience-based cooldown timings. Keep those details attached to the advice.
 
-- [Read chapter 3 in Chinese](https://github.com/yuzhang-zhong/HowToGetAlong/blob/51c28cf36a7551dbb2d6fb3a10f7117e62a483bd/book/03-%E9%9A%BE%E8%AF%B4%E7%9A%84%E8%AF%9D%E6%80%8E%E4%B9%88%E5%BC%80%E5%8F%A3.md)
-- [Review the grading and entry format](https://github.com/yuzhang-zhong/HowToGetAlong/blob/51c28cf36a7551dbb2d6fb3a10f7117e62a483bd/docs/%E5%86%99%E4%BD%9C%E8%A7%84%E8%8C%83.md)
-- [English guide](https://yuzhang-zhong.github.io/HowToGetAlong/guide/)
-- [想查一句沟通建议的研究出处，从哪儿看起？](https://yuzhang-zhong.github.io/HowToGetAlong/guide/zh/)
+## Search and offline reading
 
-## Full Technical Dossier & Related Projects
-- [Full Machine-Readable Context (`llms-full.txt`)](llms-full.txt)
-- Author Portfolio: https://github.com/yuzhang-zhong
+The search app lets you filter by keyword, chapter, evidence grade, benefit level, outcome domain, and all three effort dimensions, and marks effort-to-benefit tiers and safety-chapter priority. Inline chapter/item links open a preview directly.
 
----
+| Format | How to use it |
+| --- | --- |
+| Online, no install | [Open the English search interface](https://yuzhang-zhong.github.io/HowToGetAlong/?lang=en). Controls and chapter titles are in English; entries and sources stay in Chinese. |
+| Offline, single file | Download `HowToGetAlong.html` from [GitHub Releases](https://github.com/yuzhang-zhong/HowToGetAlong/releases/tag/guide-latest) and double-click it. The whole book and search UI are bundled into one portable file, updated automatically on every release. |
+| Local server or custom build | See [Run locally](https://github.com/yuzhang-zhong/HowToGetAlong#run-locally). |
 
-## Factual Comparison vs Alternatives
+Opening the root `index.html` directly over `file://` blocks loading chapter files in most browsers. Grab the single-file offline release if you prefer not to start a local server.
 
-| Dimension | `HowToGetAlong` (`relationship-guide`) | Generic Self-Help Blogs / Pop Psychology | Unconstrained AI Therapy / Advice Chatbots |
-| --- | --- | --- | --- |
-| Evidence transparency | 18 chapters, 274 entries explicitly graded **A / B / C** by research evidence | Uncited anecdotes or viral absolutes | Frequent hallucinated citations or sycophantic advice |
-| Cost-benefit framing | Labels emotional discomfort, time, and willpower cost for every option | Ignores real-world emotional friction | One-size-fits-all scripts |
-| Safety boundaries | Dedicated chapters on abuse, coercion, safety planning, and when NOT to "communicate more" | Often encourages staying in unsafe dynamics | Risks inappropriate conciliation advice |
-| Access modes | Open GitHub Markdown book + live searchable static web app (`https://yuzhang-zhong.github.io/HowToGetAlong/`) + grounded Agent Skill | Paywalled articles | Closed SaaS |
+## Evidence and verification
 
-## From a difficult question to a source
+### Evidence grades
 
-- [Which entries have research behind them?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#grades) HowToGetAlong labels 274 entries across 18 chapters. Use A, B and C to narrow the list, then read the source notes. Grade C includes practical judgment. Record the population and limits alongside any study you cite.
-- [Where are apologies and refusals covered?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#chapter-3) In chapter 3, entry 4 covers the parts of an apology and 5 explores embarrassment. Compare 7 on making a refusal with 8 on declining an invitation. Start with the question closest to the situation.
-- [How do I use the filters without a connection?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#offline) Download HowToGetAlong.html from the offline release. Open that file and filter by time, discomfort and persistence. The repository’s index.html loads chapter files separately and needs a local server.
-- [Can an English reader check a Mandarin reference?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#language) Switch the search controls to English. Keep the Chinese entry number, study citation and qualifications together when translating an excerpt. The full book remains in Simplified Chinese.
-- [What should a handbook agent return?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#lookup) Ask the relationship-guide skill for the chapter, entry number, evidence grade and relevant caveat. Open the full entry to check the answer. A missing citation is a reason to leave the claim unresolved.
+| Grade | Meaning |
+| --- | --- |
+| A | Concrete figures from a meta-analysis, large cohort, or randomized controlled trial; legal items cite the statute or official text. |
+| B | Research backing without precise figures, or support from small samples, single studies, or observational designs. |
+| C | Practical experience or convention without direct empirical studies. |
 
-## Interactive example
+Current totals stand at **A: 126, B: 122, and C: 26**. Grades follow the evidence, not how popular an idea is. Observational findings without exact numbers or replication cap at B; viral advice with no traceable primary paper gets C; failed replications and counter-evidence are called out explicitly.
 
-- [Who gets the next turn?](https://yuzhang-zhong.github.io/HowToGetAlong/guide/#exhibit) Follow two friends through four panels. Try describing only what is visible before deciding what either character meant.
-- [Source for the example](https://github.com/yuzhang-zhong/HowToGetAlong/blob/5eb7f3ce88770c09e1c6b73d86adeb6a62a7357e/assets/four-panel-friendship.png)
+Outcomes such as relationship quality, mental health, time, physical safety, personal freedom, longevity, and money stay separate and are never converted into a single score. Chapter 4 sorts strictly by danger and immediate priority, with no effort/benefit tier. Grades rate the backing for a claim, never a person or relationship, and entries marked awaiting human review should not be treated as settled. Formatting, tags, and sorting rules are documented in the [writing guide](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/docs/写作规范.md).
+
+### Literature verification
+
+> **Seed edition:** Every entry has been through three rounds of AI-assisted literature searches, while full-text human verification is still ongoing. Open the primary source before citing an entry, especially items marked "awaiting human review".
+
+New entries start from a primary study or official text, and unconfirmed details are logged in the [verification records](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/docs/核实记录/). Three rounds of AI retrieval are **not a substitute for human full-text verification**. Open review checklists sit at the bottom of each batch: [seed batch](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/docs/核实记录/2026-10-09-种子条目.md), [second batch](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/docs/核实记录/2026-10-09-第二批.md), and [third batch](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/docs/核实记录/2026-10-10-第三批.md).
+
+## Ask an AI assistant to use the book
+
+The repo includes a Chinese [relationship-guide skill](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/skills/relationship-guide/). It searches `book/` before replying, ranks matching entries by the handbook's rules, cites exact chapter and item numbers, and says clearly when a topic is uncovered. For active domestic violence, suicidal thoughts, or abuse of a minor, it surfaces emergency resources and immediate safety steps first.
+
+- In Claude Code or Codex: follow the [skill setup guide](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/skills/relationship-guide/README.md).
+- In knowledge-base assistants (such as Muse): upload `book/` as knowledge files and paste [SKILL.md](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/skills/relationship-guide/SKILL.md) as the system prompt.
+- In system-prompt-only assistants: paste the generated [prompt-only selection](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/skills/relationship-guide/PROMPT-ONLY.md), containing 30 frequent tips plus all 30 safety entries from chapters 4 and 16.
+
+Always double-check AI replies against the original entry, remarks, and citations; they do not replace professional advice.
+
+## FAQ
+
+**How do I pause an argument without it turning into the silent treatment?**
+See [chapter 2, item 1](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/02-吵架别吵出事.md): call a pause and agree when you will come back to the conversation. The entry is graded B: studies link getting physically worked up during a fight with unhappier marriages, but the pause itself and the half-hour length come from clinical experience, not tested trials.
+
+**What should an apology include, and where are refusals covered?**
+In [chapter 3](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/03-难说的话怎么开口.md), item 4 covers the parts of an apology and item 5 covers not skipping an apology out of embarrassment. Item 7 covers how to say no, and item 8 covers declining an invitation.
+
+**Are the "five love languages" backed by research?**
+[Chapter 10, item 4](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/10-反面清单.md) treats them as a useful vocabulary but not a prescription. Its core assumptions, such as each person having one main love language and matching it leading to a happier relationship, lack strong empirical support.
+
+**What if I am worried a relationship is controlling or unsafe?**
+Safety comes before communication techniques. For active violence, threats, or suicide risk, go straight to [chapter 4](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/04-别陷进危险关系.md) for safety planning and help channels, and see [chapter 16](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/book/16-别在网上把自己交出去.md) for online scams and intimate-image risks.
+
+**Can I read it offline?**
+Yes. Download `HowToGetAlong.html` from [GitHub Releases](https://github.com/yuzhang-zhong/HowToGetAlong/releases/tag/guide-latest) and double-click it. The whole book and the search UI are bundled into that one file.
+
+**Is the book available in English?**
+Not yet. The entries and sources are in Simplified Chinese. The [English search interface](https://yuzhang-zhong.github.io/HowToGetAlong/?lang=en) translates controls and chapter titles, and reviewed chapter translations follow the [translation guide](https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/docs/translation-guide.md).
