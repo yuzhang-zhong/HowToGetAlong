@@ -1,0 +1,41 @@
+{
+  "name": "relationship-guide",
+  "version": "1.0.0",
+  "description": "Evidence-graded interpersonal relationship and communication advisor Skill powered by a 274-entry A/B/C cited handbook with explicit discomfort/time costs and safety-first gates.",
+  "author": {
+    "name": "Yuzhang Zhong",
+    "url": "https://github.com/yuzhang-zhong"
+  },
+  "homepage": "https://github.com/yuzhang-zhong/HowToGetAlong",
+  "repository": "https://github.com/yuzhang-zhong/HowToGetAlong",
+  "license": "MIT",
+  "keywords": [
+    "codex-plugin",
+    "relationships",
+    "communication",
+    "handbook",
+    "evidence-graded",
+    "chinese"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "How to Get Along",
+    "shortDescription": "Relationship questions answered from a cited, evidence-graded handbook",
+    "longDescription": "Ask about a real conflict, apology, boundary or family request and get an answer looked up in a 274-entry Chinese relationship handbook, with each claim graded A/B/C and pointed back to its entry. If the book doesn't cover it, the skill says so. Safety situations get resources and a first step before anything else.",
+    "developerName": "Yuzhang Zhong",
+    "category": "Lifestyle",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "brandColor": "#DB2777",
+    "composerIcon": "./assets/relationship-mark.svg",
+    "logo": "./assets/relationship-mark.svg",
+    "screenshots": [
+      "./assets/four-panel-friendship.webp"
+    ],
+    "websiteURL": "https://github.com/yuzhang-zhong/HowToGetAlong",
+    "privacyPolicyURL": "https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/SECURITY.md",
+    "termsOfServiceURL": "https://github.com/yuzhang-zhong/HowToGetAlong/blob/main/LICENSE-CODE.md"
+  }
+}
