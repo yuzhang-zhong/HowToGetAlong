@@ -2,7 +2,7 @@
   <img src="assets/relationship-mark.svg" width="72" height="72" alt="Two connected conversation bubbles">
 </p>
 
-<h1 align="center">High-Value Relationship Guide</h1>
+<h1 align="center">How to Get Along</h1>
 
 <p align="center">When a relationship hits a hard, awkward, or hurtful moment, flip straight to a grounded suggestion you can actually use.</p>
 
@@ -166,7 +166,7 @@ Planned work lives in the [roadmap](docs/路线图.md): human full-text verifica
 - Book text and documentation (`book/` and `docs/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), see [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
 - Skills, search app, and build code: [MIT](LICENSE-CODE.md).
 
-When sharing or adapting book content, credit "高性价比关系指南" (High-Value Relationship Guide), link to the repository and license, and note any changes. Include version dates when quoting legal, policy, or statistical figures.
+When sharing or adapting book content, credit "高性价比关系指南" (How to Get Along), link to the repository and license, and note any changes. Include version dates when quoting legal, policy, or statistical figures.
 
 ## FAQ
 
