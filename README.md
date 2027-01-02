@@ -190,6 +190,7 @@ Not yet. The entries and sources are in Simplified Chinese. The [English search 
 
 ## Related projects
 
+- [How to Stay Safe](https://yuzhang-zhong.github.io/how-to-stay-safe/?lang=en): The same cost-and-evidence format for accounts, money transfers, scams, privacy and AI agents. 110 entries, searchable in English and Chinese ([repo](https://github.com/yuzhang-zhong/everyday-AIsafety-advisor)).
 - [Passage of Meaning (词渡)](https://github.com/yuzhang-zhong/passage-of-meaning): Trace how Chinese words shifted across centuries through dated citations and textbook essays.
 - [Dream of the Red Chamber Emotional Landscape](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map): Reread *Dream of the Red Chamber* through Grand View Garden's spaces, moods, and character paths across all 120 chapters.
 - [liuzi-kitchen](https://github.com/yuzhang-zhong/liuzi-kitchen): Bilingual cooking, grocery budget, and food-safety guide for students living abroad.
