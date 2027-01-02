@@ -192,6 +192,7 @@ Windows 换行提示：校验脚本要求章节文件保持 LF 换行，如果 G
 
 ## 相关项目
 
+- [高性价比安全指南](https://yuzhang-zhong.github.io/how-to-stay-safe/?lang=zh)：用同样的写法讲账户、转账、假消息、隐私和 AI Agent 权限，110 条，可以在线检索（[仓库](https://github.com/yuzhang-zhong/everyday-AIsafety-advisor)）。
 - [词渡 · passage-of-meaning](https://github.com/yuzhang-zhong/passage-of-meaning)：沿着带年份的历史语料和课本名篇，看汉语词语几百年间的意思变化。
 - [红楼梦情绪地景图](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map)：按 120 回流转重读大观园的空间情绪与人物聚散。
 - [留子厨房 · liuzi-kitchen](https://github.com/yuzhang-zhong/liuzi-kitchen)：面向海外留学生的清冰箱做饭、买菜预算与食品安全实用指南。
